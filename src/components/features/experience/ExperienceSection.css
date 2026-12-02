@@ -1,384 +1,599 @@
 /* ============================================
-   EXPERIENCE COMPONENT
+   EXPERIENCE — CAREER TREE
    ============================================
-   Minimal timeline-style experience cards with smooth animations
-   - Vertical timeline with connecting lines
-   - Cards slide in from alternating sides
-   - Clean, modern design matching website aesthetic
-   - Fully responsive and dynamically sized
+   Trunk down the middle, organisations branch off it on
+   alternating sides, roles hang off each branch as leaves.
+   On narrow screens the trunk moves to the left edge and
+   every branch grows to the right.
    ============================================ */
 
-/* Main Container */
 #main {
-    height: auto;
-    overflow: visible !important;
-    padding: 2rem 0;
+  height: auto;
+  overflow: visible !important;
+  padding: 2rem 0;
 }
 
-/* Section Header */
 .experience-header {
-    text-align: center;
-    margin: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 4rem) clamp(0.5rem, 2vw, 1rem) clamp(1rem, 4vw, 4rem);
-    animation: fadeIn 2s ease-in-out;
+  text-align: center;
+  margin: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 4rem) 0;
 }
 
 .experience-header h1 {
-    font-size: clamp(2rem, 6vw, 3rem);
-    font-weight: bold;
-    color: var(--text-primary);
-    margin: 0;
-    font-family: 'Inter', sans-serif;
-    letter-spacing: -0.02em;
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: bold;
+  color: var(--text-primary);
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
 }
 
-/* Fade-in Animation */
-@keyframes fadeIn {
-    0% {
-        opacity: 0;
-        transform: translateY(-20px);
-    }
-    100% {
-        opacity: 1;
-        transform: translateY(0);
-    }
+/* ---- Layout knobs ---- */
+.tree {
+  --stem: 2px;                       /* branch / leaf line weight */
+  --stem-color: var(--text-faint);
+  --reach: 96px;                     /* trunk → branch node distance */
+  --logo: 56px;                      /* logo tile height */
+  --stem-x: 26px;                    /* where the leaf stem drops from, measured in from the trunk-side edge of the logo */
+  --leaf-indent: 38px;
+  --leaf-y: 30px;                    /* leaf mark height from top of a leaf */
+  --card-pad: 22px;                  /* card inner padding (top / sides) */
+  --grow: 1;                         /* 0 → 1 as the tree scrolls in (set from JS) */
+
+  position: relative;
+  max-width: 1040px;
+  margin: clamp(2rem, 4vw, 3rem) auto 0;
+  padding: 3.25rem clamp(1rem, 3vw, 1.5rem) 0;
+  font-family: 'Inter', sans-serif;
 }
 
-
-/* Timeline Container */
-.experience-timeline {
-    max-width: min(1000px, 95vw);
-    margin: clamp(2rem, 5vw, 4rem) auto;
-    padding: clamp(1rem, 3vw, 2rem) clamp(0.75rem, 3vw, 1.5rem);
-    position: relative;
+/* ---- Trunk ---- */
+.tree-trunk {
+  position: absolute;
+  left: 50%;
+  top: 1.5rem;
+  bottom: 56px;
+  width: 4px;
+  transform: translateX(-50%);
+  border-radius: 4px;
+  /* fresh growth at the top, older wood toward the roots */
+  background: linear-gradient(to bottom, var(--accent), var(--text-faint) 70%);
 }
 
-/* Vertical Timeline Line */
-.timeline-line {
-    position: absolute;
-    left: 50%;
-    top: 0;
-    bottom: 0;
-    width: 1px;
-    background: linear-gradient(180deg,
-        transparent 0%,
-        var(--border-hairline) 10%,
-        var(--border-soft) 50%,
-        var(--border-hairline) 90%,
-        transparent 100%);
-    transform: translateX(-50%);
-    z-index: 0;
+.tree-crown {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-soft);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  z-index: 1;
 }
 
-/* Timeline Item */
-.timeline-item {
-    position: relative;
-    margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
-    z-index: 1;
+.tree-crown-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
-.timeline-item:last-child {
-    margin-bottom: 0;
+.tree-base {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -6px;
+  padding-bottom: 1rem;
 }
 
-/* Timeline Card */
-.timeline-card {
-    width: 45%;
-    background: var(--bg-surface);
-    border-radius: clamp(12px, 2vw, 16px);
-    padding: 0;
-    box-shadow:
-        0 2px 12px rgba(0, 0, 0, 0.04),
-        0 1px 4px rgba(0, 0, 0, 0.06);
-    border: 1px solid var(--border-hairline);
-    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    position: relative;
-    overflow: hidden;
+.tree-roots {
+  width: 160px;
+  height: 56px;
+  overflow: visible;
 }
 
-.timeline-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg,
-        var(--border-hairline) 0%,
-        var(--border-soft) 50%,
-        var(--border-hairline) 100%);
+.tree-roots path {
+  fill: none;
+  stroke: var(--text-faint);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.tree-base-label {
+  margin-top: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* ---- Branches ---- */
+.tree-branches {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 3rem;
+}
+
+.branch {
+  position: relative;
+  width: 50%;
+  padding-bottom: 4.5rem;
+}
+
+/* Opposite sides can tuck up beside each other */
+.branch + .branch {
+  margin-top: -1rem;
+}
+
+.branch--right {
+  margin-left: 50%;
+  padding-left: var(--reach);
+  text-align: left; /* the app centres text globally */
+}
+
+.branch--left {
+  margin-right: 50%;
+  padding-right: var(--reach);
+  text-align: right;
+}
+
+/* Limb: rises out of the trunk and curves over to the node */
+.branch-limb {
+  position: absolute;
+  top: calc(1px + var(--card-pad) + var(--logo) / 2 - var(--stem) / 2);
+  width: var(--reach);
+  height: 40px;
+  border-top: var(--stem) solid var(--stem-color);
+}
+
+.branch--right .branch-limb {
+  left: -1px;
+  border-left: var(--stem) solid var(--stem-color);
+  border-top-left-radius: 34px;
+}
+
+.branch--left .branch-limb {
+  right: -1px;
+  border-right: var(--stem) solid var(--stem-color);
+  border-top-right-radius: 34px;
+}
+
+/* ---- Card: one per organisation ---- */
+.branch-card {
+  position: relative;
+  max-width: 470px;
+  padding: var(--card-pad) var(--card-pad) 6px;
+  border-radius: 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 10px 30px -18px rgba(0, 0, 0, 0.25);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease;
+}
+
+.branch--left .branch-card {
+  margin-left: auto;
+}
+
+/* the card for a place you're still at carries a thin accent top edge */
+.branch-card:has(.leaf--current) {
+  border-top: 2px solid var(--accent);
+}
+
+.branch-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border-soft));
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.05),
+    0 24px 48px -20px rgba(0, 0, 0, 0.35);
+}
+
+/* Node: org logo + name */
+.branch-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+
+.branch--left .branch-node {
+  flex-direction: row-reverse;
+}
+
+.branch-logo {
+  flex-shrink: 0;
+  height: var(--logo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  border: var(--stem) solid var(--stem-color);
+  background: #fff;
+  overflow: hidden;
+}
+
+/* Square logos fill their tile; wide wordmarks get breathing room
+   on white and keep their full width — nothing is cropped. */
+.branch-logo img {
+  display: block;
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+.branch-logo--square {
+  width: var(--logo);
+}
+
+.branch-logo--square img {
+  width: 100%;
+}
+
+.branch-logo--wide {
+  padding: 8px 12px;
+}
+
+.branch-logo--wide img {
+  max-width: 150px;
+}
+
+.branch-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.branch-org {
+  margin: 0;
+  font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.branch-span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* ---- Leaves ----
+   Classic tree-view lines: every leaf draws an elbow (├ / └)
+   from the stem to its mark, and all but the last continue
+   the stem down past themselves. */
+.leaves {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.branch--right .leaves {
+  margin-left: calc(var(--stem-x) - var(--stem) / 2);
+}
+
+.branch--left .leaves {
+  margin-right: calc(var(--stem-x) - var(--stem) / 2);
+}
+
+.leaf {
+  position: relative;
+  padding-top: 18px;
+  padding-bottom: 22px;
+}
+
+.branch--right .leaf {
+  padding-left: var(--leaf-indent);
+}
+
+.branch--left .leaf {
+  padding-right: var(--leaf-indent);
+}
+
+.leaf::before,
+.leaf::after {
+  content: '';
+  position: absolute;
+  border-color: var(--stem-color);
+  border-style: solid;
+  border-width: 0;
+}
+
+.leaf::before {
+  top: 0;
+  height: var(--leaf-y);
+  width: calc(var(--leaf-indent) - 12px);
+  border-bottom-width: var(--stem);
+}
+
+.leaf::after {
+  top: var(--leaf-y);
+  bottom: 0;
+}
+
+.leaf:last-child::after {
+  display: none;
+}
+
+.branch--right .leaf::before {
+  left: 0;
+  border-left-width: var(--stem);
+  border-bottom-left-radius: 12px;
+}
+
+.branch--right .leaf::after {
+  left: 0;
+  border-left-width: var(--stem);
+}
+
+.branch--left .leaf::before {
+  right: 0;
+  border-right-width: var(--stem);
+  border-bottom-right-radius: 12px;
+}
+
+.branch--left .leaf::after {
+  right: 0;
+  border-right-width: var(--stem);
+}
+
+/* The leaf itself: a pointed leaf shape at the end of each elbow */
+.leaf-mark {
+  position: absolute;
+  top: calc(var(--leaf-y) - 6px);
+  width: 13px;
+  height: 13px;
+  border: var(--stem) solid var(--stem-color);
+  background: var(--bg-surface);
+}
+
+.branch--right .leaf-mark {
+  left: calc(var(--leaf-indent) - 14px);
+  border-radius: 0 80% 0 80%;
+}
+
+.branch--left .leaf-mark {
+  right: calc(var(--leaf-indent) - 14px);
+  border-radius: 80% 0 80% 0;
+}
+
+.leaf--current .leaf-mark {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.leaf-role {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.leaf-meta {
+  margin: 3px 0 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.leaf--current .leaf-meta {
+  color: var(--accent);
+}
+
+.leaf-desc {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  max-width: 420px;
+}
+
+.branch--left .leaf-desc {
+  margin-left: auto;
+}
+
+/* ---- Growing ----
+   Only applies once JS has added .tree--animate, so the tree is
+   never hidden if the script doesn't run. */
+.tree--animate .tree-trunk {
+  transform: translateX(-50%) scaleY(var(--grow));
+  transform-origin: 50% 0;
+  transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.tree--animate .branch-limb {
+  transform: scaleX(0);
+  transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.tree--animate .branch--right .branch-limb {
+  transform-origin: 0 0;
+}
+
+.tree--animate .branch--left .branch-limb {
+  transform-origin: 100% 0;
+}
+
+.tree--animate .branch-card {
+  opacity: 0;
+}
+
+/* keyframes (not a transition) so the hover lift stays instant */
+@keyframes branch-card-in {
+  from {
     opacity: 0;
-    transition: opacity 0.3s ease;
+    transform: translateY(18px) scale(0.96);
+  }
 }
 
-.timeline-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 
-        0 12px 32px rgba(0, 0, 0, 0.08),
-        0 6px 16px rgba(0, 0, 0, 0.04);
+.tree--animate .leaf {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.4s ease calc(0.7s + var(--i, 0) * 0.15s),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1) calc(0.7s + var(--i, 0) * 0.15s);
 }
 
-.timeline-card:hover::before {
-    opacity: 1;
+.tree--animate .leaf-mark {
+  transform: scale(0) rotate(-45deg);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1)
+    calc(0.85s + var(--i, 0) * 0.15s);
 }
 
-.timeline-card-inner {
-    padding: clamp(1.25rem, 3vw, 2rem);
+.tree--animate .branch.is-grown .branch-limb {
+  transform: scaleX(1);
 }
 
-/* Left-aligned cards */
-.timeline-left .timeline-card {
-    margin-left: 0;
-    margin-right: auto;
+.tree--animate .branch.is-grown .branch-card {
+  opacity: 1;
+  animation: branch-card-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.35s backwards;
 }
 
-/* Right-aligned cards */
-.timeline-right .timeline-card {
-    margin-left: auto;
-    margin-right: 0;
+.tree--animate .branch.is-grown .leaf {
+  opacity: 1;
+  transform: none;
 }
 
-/* Card Header */
-.timeline-card-header {
-    display: flex;
+.tree--animate .branch.is-grown .leaf-mark {
+  transform: none;
+}
+
+/* ---- Narrow: trunk on the left, everything grows right ---- */
+@media (max-width: 720px) {
+  .tree {
+    --reach: 52px;
+    --logo: 48px;
+    --stem-x: 22px;
+    --card-pad: 16px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .tree-trunk,
+  .tree-crown {
+    left: calc(1rem + 2px);
+    transform: none;
+  }
+
+  .tree--animate .tree-trunk {
+    transform: scaleY(var(--grow));
+  }
+
+  .tree-crown {
+    left: 0.4rem;
+  }
+
+  .tree-base {
     align-items: flex-start;
-    gap: clamp(1rem, 2.5vw, 1.5rem);
-    margin-bottom: clamp(1rem, 2.5vw, 1.25rem);
-    padding-bottom: clamp(1rem, 2.5vw, 1.25rem);
-    border-bottom: 1px solid var(--border-hairline);
+    margin-left: calc(1rem - 78px);
+  }
+
+  .tree-base-label {
+    margin-left: 70px;
+  }
+
+  .branch,
+  .branch--left,
+  .branch--right {
+    width: auto;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: var(--reach);
+    padding-right: 0;
+    text-align: left;
+  }
+
+  .branch + .branch {
+    margin-top: 0;
+  }
+
+  .branch--left .branch-node {
+    flex-direction: row;
+  }
+
+  .branch--left .branch-limb {
+    right: auto;
+    left: -1px;
+    border-right: 0;
+    border-left: var(--stem) solid var(--stem-color);
+    border-top-right-radius: 0;
+    border-top-left-radius: 34px;
+  }
+
+  .branch--left .leaves {
+    margin-right: 0;
+    margin-left: calc(var(--stem-x) - var(--stem) / 2);
+  }
+
+  .branch--left .leaf {
+    padding-right: 0;
+    padding-left: var(--leaf-indent);
+  }
+
+  .branch--left .leaf::before,
+  .branch--left .leaf::after {
+    right: auto;
+    left: 0;
+    border-right-width: 0;
+    border-left-width: var(--stem);
+  }
+
+  .branch--left .leaf::before {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 12px;
+  }
+
+  .branch--left .leaf-mark {
+    right: auto;
+    left: calc(var(--leaf-indent) - 14px);
+    border-radius: 0 80% 0 80%;
+  }
+
+  .branch--left .leaf-desc {
+    margin-left: 0;
+  }
+
+  .branch--left .branch-card {
+    margin-left: 0;
+  }
+
+  .tree--animate .branch--left .branch-limb {
+    transform-origin: 0 0;
+  }
 }
 
-/* Timeline Logo */
-.timeline-logo {
-    width: clamp(44px, 6vw, 60px);
-    height: clamp(44px, 6vw, 60px);
-    flex-shrink: 0;
-    /* Fixed light chip (not themed) — several company logos are
-       transparent PNGs authored for a light background */
-    background: linear-gradient(135deg, #FAFAFA 0%, #F0F0F0 100%);
-    border-radius: clamp(10px, 1.5vw, 12px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: clamp(0.5rem, 1.2vw, 0.75rem);
-    box-shadow:
-        0 2px 8px rgba(0, 0, 0, 0.05),
-        inset 0 1px 0 var(--glass-highlight);
-    border: 1px solid var(--border-hairline);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+/* ---- Hover lens: the flat, readable pop-up copy of a card ---- */
+.exp-lens-tree.tree {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  --card-pad: 26px;
 }
 
-.timeline-card:hover .timeline-logo {
-    transform: scale(1.05) translateY(-2px);
-    box-shadow:
-        0 4px 12px rgba(0, 0, 0, 0.08),
-        inset 0 1px 0 var(--glass-highlight);
+.exp-lens-tree .branch {
+  width: auto;
+  margin: 0;
+  padding: 0;
 }
 
-.timeline-logo img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.05));
+.exp-lens-tree .branch-card {
+  max-width: none;
+  border-radius: 20px;
 }
 
-/* Timeline Info */
-.timeline-info {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: clamp(0.25rem, 1vw, 0.5rem);
-}
-
-.timeline-role {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(1.1rem, 3vw, 1.5rem);
-    font-weight: 600;
-    color: var(--text-primary);
-    margin: 0;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-}
-
-.timeline-company {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(0.875rem, 2vw, 1rem);
-    font-weight: 500;
-    color: var(--text-tertiary);
-    margin: 0;
-    letter-spacing: -0.01em;
-}
-
-/* Timeline Card Body */
-.timeline-card-body {
-    display: flex;
-    flex-direction: column;
-    gap: clamp(0.625rem, 1.5vw, 0.875rem);
-}
-
-.timeline-duration {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(0.7rem, 1.5vw, 0.8rem);
-    font-weight: 500;
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    display: inline-block;
-    width: fit-content;
-    padding: clamp(0.2rem, 0.5vw, 0.25rem) clamp(0.5rem, 1.2vw, 0.75rem);
-    background: var(--border-hairline);
-    border-radius: clamp(4px, 1vw, 6px);
-}
-
-/* Timeline Description */
-.timeline-description {
-    font-family: 'Inter', sans-serif;
-    font-size: clamp(0.85rem, 2vw, 0.95rem);
-    font-weight: 400;
-    color: var(--text-secondary);
-    margin: 0;
-    line-height: 1.65;
-    letter-spacing: -0.01em;
-}
-
-/* Responsive Design - Tablet and below - Keep alternating layout */
-@media (max-width: 968px) {
-    .timeline-line {
-        left: 50%;
-    }
-
-    .timeline-card {
-        width: calc(48% - 1rem);
-        max-width: 400px;
-    }
-
-    .timeline-left .timeline-card {
-        margin-left: 0;
-        margin-right: auto;
-    }
-
-    .timeline-right .timeline-card {
-        margin-left: auto;
-        margin-right: 0;
-    }
-}
-
-/* Mobile responsiveness - Keep alternating layout */
-@media (max-width: 768px) {
-    #main {
-        padding: 1.5rem 0;
-    }
-
-    .experience-timeline {
-        padding: clamp(1rem, 3vw, 1.5rem) clamp(0.5rem, 2vw, 1rem);
-    }
-
-    .timeline-line {
-        left: 50%;
-    }
-
-    .timeline-card {
-        width: calc(47% - 0.5rem);
-        max-width: 350px;
-    }
-
-    .timeline-left .timeline-card {
-        margin-left: 0;
-        margin-right: auto;
-    }
-
-    .timeline-right .timeline-card {
-        margin-left: auto;
-        margin-right: 0;
-    }
-
-    .timeline-card-inner {
-        padding: clamp(1rem, 3vw, 1.5rem);
-    }
-
-    .timeline-card-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: clamp(0.75rem, 2vw, 1rem);
-    }
-}
-
-/* Small mobile - Keep alternating layout with narrower cards */
-@media (max-width: 480px) {
-    #main {
-        padding: 1rem 0;
-    }
-
-    .experience-timeline {
-        padding: clamp(0.75rem, 2vw, 1rem) clamp(0.25rem, 1vw, 0.5rem);
-    }
-
-    .timeline-line {
-        left: 50%;
-    }
-
-    .timeline-card {
-        width: calc(48% - 0.25rem);
-        max-width: 300px;
-    }
-
-    .timeline-left .timeline-card {
-        margin-left: 0;
-        margin-right: auto;
-    }
-
-    .timeline-right .timeline-card {
-        margin-left: auto;
-        margin-right: 0;
-    }
-
-    .timeline-card-inner {
-        padding: clamp(0.875rem, 2.5vw, 1.25rem);
-    }
-}
-
-/* Very small screens - Keep alternating layout */
-@media (max-width: 360px) {
-    .experience-model-viewer {
-        max-width: 95%;
-        height: clamp(120px, 30vw, 150px);
-    }
-
-    .experience-timeline {
-        padding: clamp(0.75rem, 2vw, 1rem) clamp(0.25rem, 1vw, 0.5rem);
-    }
-
-    .timeline-line {
-        left: 50%;
-    }
-
-    .timeline-card {
-        width: calc(47% - 0.25rem);
-        max-width: 280px;
-    }
-
-    .timeline-left .timeline-card {
-        margin-left: 0;
-        margin-right: auto;
-    }
-
-    .timeline-right .timeline-card {
-        margin-left: auto;
-        margin-right: 0;
-    }
-}
-
-/* Large desktop */
-@media (min-width: 1440px) {
-    .experience-model-viewer {
-        max-width: 550px;
-        height: 280px;
-    }
-}
-
-/* Extra large desktop */
-@media (min-width: 1920px) {
-    .experience-model-viewer {
-        max-width: 600px;
-        height: 300px;
-    }
+.exp-lens-tree .leaf-desc {
+  max-width: none;
+  font-size: 0.95rem;
 }
