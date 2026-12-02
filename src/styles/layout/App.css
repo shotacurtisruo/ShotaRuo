@@ -103,3 +103,9 @@ button {
   font-family: 'Inter', sans-serif;
   cursor: pointer;
 }
+
+/* Phones: the plain scrolling page (see App.js). Room for the fixed
+   header, as the flythrough plane gives it on desktop. */
+.page-flat {
+  padding-top: clamp(75px, 10vw, 100px);
+}

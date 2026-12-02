@@ -3,6 +3,7 @@
    ============================================ */
 
 import './styles/layout/App.css';
+import { useEffect, useState } from 'react';
 
 // Layout Components
 import { Header } from './components/layout/Header';
@@ -25,6 +26,23 @@ const SECTIONS = [
   { id: 'contact', label: 'Contact' },
 ];
 
+/* Phones and other touch screens get the plain scrolling page. The
+   flythrough turns the whole page into one 3D layer, which costs more
+   graphics memory than phone browsers allow (iOS Safari kills the tab),
+   and its hover features don't exist on touch anyway. */
+const FLAT_QUERY = '(max-width: 767px), (hover: none)';
+const useFlatPage = () => {
+  const get = () => typeof window !== 'undefined' && window.matchMedia(FLAT_QUERY).matches;
+  const [flat, setFlat] = useState(get);
+  useEffect(() => {
+    const mq = window.matchMedia(FLAT_QUERY);
+    const on = () => setFlat(mq.matches);
+    mq.addEventListener?.('change', on);
+    return () => mq.removeEventListener?.('change', on);
+  }, []);
+  return flat;
+};
+
 /**
  * Main App Component
  *
@@ -35,11 +53,14 @@ const SECTIONS = [
  *   → Photos → Footer)
  */
 function App() {
+  const flat = useFlatPage();
+  const Page = flat ? FlatPage : Flythrough;
+
   return (
     <div className="App">
       <Header />
 
-      <Flythrough sections={SECTIONS}>
+      <Page sections={SECTIONS}>
         <section id="animation">
           <HeroSection />
         </section>
@@ -57,9 +78,12 @@ function App() {
         <div id="contact">
           <Footer />
         </div>
-      </Flythrough>
+      </Page>
     </div>
   );
 }
+
+/* The same sections as a normal page, clear of the fixed header */
+const FlatPage = ({ children }) => <main className="page-flat">{children}</main>;
 
 export default App;
