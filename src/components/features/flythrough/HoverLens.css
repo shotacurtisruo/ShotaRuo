@@ -1,0 +1,31 @@
+/* Flat, readable copy of something on the tilted plane */
+.hover-lens {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 900;
+  pointer-events: none;
+  visibility: hidden;
+  border-radius: 20px;
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.12),
+    0 40px 90px -20px rgba(0, 0, 0, 0.55);
+}
+
+.hover-lens.is-placed {
+  visibility: visible;
+  animation: hover-lens-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes hover-lens-in {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hover-lens.is-placed {
+    animation: none;
+  }
+}
