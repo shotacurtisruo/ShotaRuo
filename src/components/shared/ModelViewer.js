@@ -10,6 +10,11 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, Environment, useGLTF } from '@react-three/drei';
 import './ModelViewer.css';
 
+/* Touch devices (phones) get a lighter scene: no downloaded HDR
+   lighting map and a lower pixel ratio, to stay within the memory
+   phone browsers allow. */
+const LITE = typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches;
+
 function Model({ url, scale = 1 }) {
   const { scene } = useGLTF(url);
   return <primitive object={scene} scale={scale} />;
@@ -32,11 +37,12 @@ export const ModelViewer = ({
       <Canvas
         className="model-viewer-canvas"
         camera={{ position: cameraPosition, fov: isFooterModel ? 60 : 50 }}
-        gl={{ antialias: true, alpha: true }}
+        gl={{ antialias: !LITE, alpha: true }}
+        dpr={LITE ? 1 : [1, 2]}
         style={isFooterModel ? { width: '100%', height: '100%', display: 'block' } : {}}
       >
         <Suspense fallback={null}>
-          <ambientLight intensity={0.5} />
+          <ambientLight intensity={LITE ? 1.1 : 0.5} />
           <directionalLight position={[10, 10, 5]} intensity={1} />
           <pointLight position={[-10, -10, -5]} intensity={0.5} />
           <Model url={modelPath} scale={modelScale} />
@@ -49,7 +55,7 @@ export const ModelViewer = ({
             minDistance={isFooterModel ? 2 : 3}
             maxDistance={isFooterModel ? 5 : 10}
           />
-          <Environment preset="city" />
+          {!LITE && <Environment preset="city" />}
         </Suspense>
       </Canvas>
     </div>

@@ -75,6 +75,8 @@ export const PhotoSection = () => {
                 key={i}
                 src={photo.src}
                 alt={photo.label}
+                loading="lazy"
+                decoding="async"
                 className={`preview-img${activeIdx === i ? ' is-active' : ''}`}
               />
             ))}
