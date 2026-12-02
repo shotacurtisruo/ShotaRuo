@@ -33,8 +33,29 @@
   border-bottom: 1px solid var(--border-soft);
   text-decoration: none;
   color: inherit;
+  text-align: left; /* keep titles in one column whether or not a row has the store pill */
   overflow: hidden;
   cursor: pointer;
+}
+
+/* The project's site link covers the whole row */
+.p-band-link {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.p-band-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* Text ignores the pointer so clicks fall through to the row link */
+.p-num,
+.p-title,
+.p-desc,
+.p-arrow {
+  pointer-events: none;
 }
 
 /* The flood layer */
@@ -48,7 +69,7 @@
   z-index: 0;
 }
 
-a.p-band:hover .p-band-flood {
+.p-band:hover .p-band-flood {
   transform: scaleX(1);
 }
 
@@ -74,7 +95,7 @@ a.p-band:hover .p-band-flood {
   transition: color 0.25s ease;
 }
 
-a.p-band:hover .p-num {
+.p-band:hover .p-num {
   color: var(--surface-invert-muted);
 }
 
@@ -90,7 +111,7 @@ a.p-band:hover .p-num {
   transition: color 0.2s ease;
 }
 
-a.p-band:hover .p-title {
+.p-band:hover .p-title {
   color: var(--surface-invert-text);
 }
 
@@ -107,7 +128,7 @@ a.p-band:hover .p-title {
   transition: opacity 0.25s ease 0.1s, transform 0.25s ease 0.1s;
 }
 
-a.p-band:hover .p-desc {
+.p-band:hover .p-desc {
   opacity: 1;
   transform: translateX(0);
 }
@@ -120,9 +141,75 @@ a.p-band:hover .p-desc {
   transition: color 0.2s ease 0.05s, opacity 0.2s ease 0.05s, transform 0.25s ease;
 }
 
-a.p-band:hover .p-arrow {
+.p-band:hover .p-arrow {
   opacity: 0.8;
   transform: translate(2px, -2px);
+}
+
+/* ── App Store pill ──
+   Always visible (hover doesn't exist on phones or mid-flythrough).
+   Sits above the row link, and swaps colours with the flood so it
+   reads on both surfaces. */
+.p-store {
+  position: relative;
+  z-index: 3;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.95rem 0.5rem 0.75rem;
+  border-radius: 999px;
+  background: var(--surface-invert-bg);
+  color: var(--surface-invert-text);
+  text-decoration: none;
+  line-height: 1;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.p-store:hover {
+  transform: translateY(-1px);
+}
+
+.p-store:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.p-band:hover .p-store {
+  background: var(--surface-invert-text);
+  color: var(--surface-invert-bg);
+}
+
+.p-store-glyph {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  margin-top: -2px;
+}
+
+.p-store-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: 'Inter', sans-serif;
+  text-align: left;
+}
+
+.p-store-small {
+  font-size: 0.6rem;
+  letter-spacing: 0.01em;
+  opacity: 0.75;
+}
+
+.p-store-big {
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* With the pill in the row, the description makes room for it */
+.p-band--app .p-desc {
+  max-width: 200px;
 }
 
 /* Muted — coming soon */
@@ -146,5 +233,17 @@ a.p-band:hover .p-arrow {
 
   .p-arrow {
     display: none;
+  }
+
+  .p-store {
+    padding: 0.45rem 0.8rem 0.45rem 0.65rem;
+  }
+
+  .p-store-small {
+    display: none;
+  }
+
+  .p-store-big {
+    font-size: 0.85rem;
   }
 }

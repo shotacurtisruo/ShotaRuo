@@ -1,0 +1,134 @@
+/* ============================================
+   FLYTHROUGH
+   ============================================ */
+
+.fly-world {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.fly-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  overflow: clip; /* focus can't scroll a clipped box out from under the transform */
+  pointer-events: none;
+}
+
+.fly-plane {
+  --fly-t: 0;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform-origin: 50% 0 0;
+  will-change: transform;
+  pointer-events: auto;
+  background: var(--bg-page);
+  /* make room for the fixed header, as body padding used to */
+  padding-top: clamp(75px, 10vw, 100px);
+  /* the page's edge only shows once it starts to lean back */
+  box-shadow:
+    0 0 0 1px rgba(127, 127, 127, calc(0.25 * var(--fly-t))),
+    0 40px 120px rgba(0, 0, 0, calc(0.35 * var(--fly-t)));
+}
+
+/* Section seams: a hairline + ruler ticks that fade in with the tilt */
+.fly-plane > * {
+  position: relative;
+}
+.fly-plane > * + *::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: var(--accent);
+  opacity: calc(0.6 * var(--fly-t));
+  pointer-events: none;
+}
+
+.fly-spacer {
+  width: 1px;
+  pointer-events: none;
+}
+
+/* ---- Legend (left) ---- */
+.fly-index {
+  position: fixed;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  transition: opacity 0.2s linear;
+}
+
+.fly-index-item {
+  display: grid;
+  grid-template-columns: 22px auto 10px;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 2px 0;
+}
+
+.fly-index-item:hover,
+.fly-index-item:focus-visible {
+  color: var(--text-primary);
+}
+
+.fly-index-num {
+  color: var(--text-faint);
+}
+
+.fly-index-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.4;
+}
+
+.fly-index-item.is-active {
+  color: var(--text-primary);
+}
+
+.fly-index-item.is-active .fly-index-dot {
+  background: var(--accent);
+  opacity: 1;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+/* ---- Readout (bottom left) ---- */
+.fly-readout {
+  position: fixed;
+  left: 24px;
+  bottom: 20px;
+  z-index: 3;
+  display: flex;
+  gap: 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10px;
+  color: var(--text-muted);
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The legend sits in the margin beside the page; hide it once
+   the page is wide enough to run under it. */
+@media (max-width: 1279px) {
+  .fly-index {
+    display: none;
+  }
+}

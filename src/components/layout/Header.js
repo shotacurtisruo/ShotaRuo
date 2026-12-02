@@ -8,14 +8,25 @@ import React, { useState, useEffect } from 'react';
 import '../../styles/layout/App.css';
 import './Header.css';
 import { useTheme } from '../../hooks/useTheme';
+import { scrollToSection, getActiveSection, onActiveSection } from '../../utils/flyNav';
 
 export const Header = () => {
   const [activeSection, setActiveSection] = useState('');
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [theme, toggleTheme] = useTheme();
 
+  useEffect(
+    () => onActiveSection((id) => setActiveSection(id === 'contact' ? 'photos' : id)),
+    []
+  );
+
   useEffect(() => {
     const handleScroll = () => {
+      const flyActive = getActiveSection();
+      if (flyActive) {
+        setActiveSection(flyActive === 'contact' ? 'photos' : flyActive);
+        return;
+      }
       const sections = ['animation', 'experience', 'myprojects', 'photos'];
       const scrollPosition = window.scrollY + 100;
 
@@ -59,10 +70,7 @@ export const Header = () => {
 
   const handleClick = (e, href) => {
     e.preventDefault();
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    scrollToSection(href.slice(1));
   };
 
   const navItems = [

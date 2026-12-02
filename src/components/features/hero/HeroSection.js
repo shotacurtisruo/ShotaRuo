@@ -10,6 +10,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './HeroSection.css';
 import { ResumeModal } from '../../shared/ResumeModal';
 import { useTheme } from '../../../hooks/useTheme';
+import { scrollToSection as flyTo } from '../../../utils/flyNav';
 
 const BOOT_COMMAND = 'whoami';
 
@@ -72,8 +73,7 @@ const prefersReducedMotion = () =>
 /* Let the printed answer land before carrying them down to the section */
 const scrollToSection = (id) => {
   setTimeout(() => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+    flyTo(id, prefersReducedMotion() ? 'auto' : 'smooth');
   }, 900);
 };
 
