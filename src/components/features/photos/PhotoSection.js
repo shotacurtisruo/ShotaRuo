@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import './PhotoSection.css';
+import { useHoverLens } from '../flythrough/useHoverLens';
 
 const PHOTOS = [
   { src: '/images/photos/IMG_1073.webp',          label: 'brothers' },
@@ -14,6 +15,34 @@ const PHOTOS = [
 
 export const PhotoSection = () => {
   const [activeIdx, setActiveIdx] = useState(0);
+  const frameRef = useRef(null);
+  const lens = useHoverLens({ width: null, className: 'photo-lens' });
+
+  // keyed by photo, so moving to another photo re-opens the lens
+  const lensBind = lens.bind(activeIdx);
+
+  /* Hovering the photo lifts it off the page and tilts it a few
+     degrees toward the cursor, with a soft glare that follows. */
+  const handleMove = (e) => {
+    lensBind.onMouseMove(e);
+    const el = frameRef.current;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;  // -0.5 … 0.5
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    el.style.setProperty('--ry', `${(x * 8).toFixed(2)}deg`);
+    el.style.setProperty('--rx', `${(-y * 8).toFixed(2)}deg`);
+    el.style.setProperty('--gx', `${((x + 0.5) * 100).toFixed(1)}%`);
+    el.style.setProperty('--gy', `${((y + 0.5) * 100).toFixed(1)}%`);
+  };
+
+  const handleLeave = () => {
+    lensBind.onMouseLeave();
+    const el = frameRef.current;
+    if (!el) return;
+    el.style.setProperty('--rx', '0deg');
+    el.style.setProperty('--ry', '0deg');
+  };
 
   return (
     <section id="photos">
@@ -35,7 +64,12 @@ export const PhotoSection = () => {
 
         {/* Right — sticky preview */}
         <div className="photos-preview">
-          <div className="preview-frame">
+          <div
+            className="preview-frame"
+            ref={frameRef}
+            onMouseMove={handleMove}
+            onMouseLeave={handleLeave}
+          >
             {PHOTOS.map((photo, i) => (
               <img
                 key={i}
@@ -44,6 +78,7 @@ export const PhotoSection = () => {
                 className={`preview-img${activeIdx === i ? ' is-active' : ''}`}
               />
             ))}
+            <span className="preview-glare" aria-hidden="true" />
           </div>
           <div className="preview-meta">
             <span className="meta-label">{PHOTOS[activeIdx].label}</span>
@@ -53,6 +88,18 @@ export const PhotoSection = () => {
           </div>
         </div>
       </div>
+
+      {lens.render((i) => (
+        <figure className="photo-lens-figure">
+          <img src={PHOTOS[i].src} alt="" />
+          <figcaption>
+            <span>{PHOTOS[i].label}</span>
+            <span className="photo-lens-count">
+              {String(i + 1).padStart(2, '0')} / {String(PHOTOS.length).padStart(2, '0')}
+            </span>
+          </figcaption>
+        </figure>
+      ))}
     </section>
   );
 };
