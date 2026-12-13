@@ -1,249 +1,84 @@
-#projects-main {
-  background: var(--bg-page);
-  padding: clamp(3rem, 6vw, 6rem) clamp(1.5rem, 5vw, 4rem);
+.projects {
+  padding-top: 80px;
+  padding-bottom: 40px;
+  scroll-margin-top: 20px;
 }
 
-.projects-header {
-  text-align: center;
-  margin-bottom: clamp(2.5rem, 5vw, 4rem);
-}
-
-.projects-header h1 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(2rem, 6vw, 3rem);
-  font-weight: bold;
-  color: var(--text-primary);
-  margin: 0;
-  letter-spacing: -0.02em;
-}
-
-/* ── Bands ── */
-.projects-bands {
-  max-width: 960px;
-  margin: 0 auto;
-  border-top: 1px solid var(--border-soft);
-}
-
-.p-band {
-  position: relative;
+.projects-head {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.projects-count {
+  color: var(--fn-muted);
+}
+
+.projects-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--fn-line);
+}
+
+.projects-list li {
+  border-bottom: 1px solid var(--fn-line);
+}
+
+.project-row {
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: clamp(1rem, 3vw, 2rem);
-  padding: clamp(1.4rem, 3vw, 2rem) 1rem;
-  border-bottom: 1px solid var(--border-soft);
-  text-decoration: none;
-  color: inherit;
-  text-align: left; /* keep titles in one column whether or not a row has the store pill */
-  overflow: hidden;
-  cursor: pointer;
+  gap: 24px;
+  padding: 30px 16px;
+  transition: background 0.4s var(--fn-ease), padding 0.4s var(--fn-ease);
 }
 
-/* The project's site link covers the whole row */
-.p-band-link {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
+.project-row:hover {
+  background: var(--fn-bg-raised);
+  padding-left: 32px;
 }
 
-.p-band-link:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: -2px;
+.project-num {
+  width: 60px;
+  color: var(--fn-muted);
 }
 
-/* Text ignores the pointer so clicks fall through to the row link */
-.p-num,
-.p-title,
-.p-desc,
-.p-arrow {
-  pointer-events: none;
-}
-
-/* The flood layer */
-.p-band-flood {
-  position: absolute;
-  inset: 0;
-  background: var(--surface-invert-bg);
-  transform: scaleX(0);
-  transform-origin: left center;
-  transition: transform 0.38s cubic-bezier(0.76, 0, 0.24, 1);
-  z-index: 0;
-}
-
-.p-band:hover .p-band-flood {
-  transform: scaleX(1);
-}
-
-/* All text sits above the flood */
-.p-num,
-.p-title,
-.p-desc,
-.p-arrow {
-  position: relative;
-  z-index: 1;
-}
-
-/* Number */
-.p-num {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 400;
-  color: var(--text-faint);
-  letter-spacing: 0.06em;
-  font-variant-numeric: tabular-nums;
-  flex-shrink: 0;
-  width: 2rem;
-  transition: color 0.25s ease;
-}
-
-.p-band:hover .p-num {
-  color: var(--surface-invert-muted);
-}
-
-/* Title */
-.p-title {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(1.6rem, 4.5vw, 2.75rem);
-  font-weight: 300;
-  color: var(--text-primary);
-  letter-spacing: -0.025em;
+.project-title {
+  flex: 1 1 260px;
+  font-family: var(--fn-serif);
+  font-size: clamp(40px, 5vw, 52px);
   line-height: 1;
-  flex: 1;
-  transition: color 0.2s ease;
 }
 
-.p-band:hover .p-title {
-  color: var(--surface-invert-text);
+.project-accent {
+  color: var(--fn-accent);
 }
 
-/* Description — hidden by default, slides in on hover */
-.p-desc {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(0.75rem, 1.4vw, 0.875rem);
-  color: var(--surface-invert-muted);
-  letter-spacing: -0.01em;
-  flex-shrink: 0;
-  max-width: 260px;
-  opacity: 0;
-  transform: translateX(12px);
-  transition: opacity 0.25s ease 0.1s, transform 0.25s ease 0.1s;
+.project-desc {
+  flex: 1 1 320px;
+  font-size: 16px;
+  color: var(--fn-text-soft);
 }
 
-.p-band:hover .p-desc {
-  opacity: 1;
-  transform: translateX(0);
-}
-
-/* Arrow */
-.p-arrow {
-  flex-shrink: 0;
-  color: var(--surface-invert-text);
-  opacity: 0;
-  transition: color 0.2s ease 0.05s, opacity 0.2s ease 0.05s, transform 0.25s ease;
-}
-
-.p-band:hover .p-arrow {
-  opacity: 0.8;
-  transform: translate(2px, -2px);
-}
-
-/* ── App Store pill ──
-   Always visible (hover doesn't exist on phones or mid-flythrough).
-   Sits above the row link, and swaps colours with the flood so it
-   reads on both surfaces. */
-.p-store {
-  position: relative;
-  z-index: 3;
-  flex-shrink: 0;
+.project-arrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  padding: 0.5rem 0.95rem 0.5rem 0.75rem;
-  border-radius: 999px;
-  background: var(--surface-invert-bg);
-  color: var(--surface-invert-text);
-  text-decoration: none;
-  line-height: 1;
-  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid var(--fn-line-strong);
+  font-size: 20px;
+  transition: transform 0.4s var(--fn-ease), background 0.4s, color 0.4s, border-color 0.4s;
 }
 
-.p-store:hover {
-  transform: translateY(-1px);
-}
-
-.p-store:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.p-band:hover .p-store {
-  background: var(--surface-invert-text);
-  color: var(--surface-invert-bg);
-}
-
-.p-store-glyph {
-  width: 1.25rem;
-  height: 1.25rem;
-  flex-shrink: 0;
-  margin-top: -2px;
-}
-
-.p-store-text {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  font-family: 'Inter', sans-serif;
-  text-align: left;
-}
-
-.p-store-small {
-  font-size: 0.6rem;
-  letter-spacing: 0.01em;
-  opacity: 0.75;
-}
-
-.p-store-big {
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-/* With the pill in the row, the description makes room for it */
-.p-band--app .p-desc {
-  max-width: 200px;
-}
-
-/* Muted — coming soon */
-.p-band--muted {
-  cursor: default;
-}
-
-.p-band--muted .p-title {
-  color: var(--text-faint);
-}
-
-.p-band--muted .p-num {
-  color: var(--text-faint);
-}
-
-/* ── Mobile ── */
-@media (max-width: 600px) {
-  .p-desc {
-    display: none;
-  }
-
-  .p-arrow {
-    display: none;
-  }
-
-  .p-store {
-    padding: 0.45rem 0.8rem 0.45rem 0.65rem;
-  }
-
-  .p-store-small {
-    display: none;
-  }
-
-  .p-store-big {
-    font-size: 0.85rem;
-  }
+.project-row:hover .project-arrow {
+  transform: rotate(-45deg);
+  background: var(--fn-accent);
+  border-color: var(--fn-accent);
+  color: var(--fn-bg);
 }
