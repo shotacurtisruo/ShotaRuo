@@ -41,12 +41,49 @@
 }
 
 .life-frame {
+  position: relative;
+  display: block;
+  width: 100%;
   height: 400px;
+  padding: 0;
+  border: 0;
   overflow: hidden;
   border-radius: 14px;
+  background: var(--fn-bg-raised);
+  cursor: zoom-in;
+}
+
+.life-strip.is-dragging .life-frame {
+  cursor: grabbing;
+}
+
+.life-zoom {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(14, 18, 16, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--fn-text);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s, transform 0.3s var(--fn-ease);
+}
+
+.life-card:hover .life-zoom,
+.life-frame:focus-visible .life-zoom {
+  opacity: 1;
+  transform: none;
 }
 
 .life-frame img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;

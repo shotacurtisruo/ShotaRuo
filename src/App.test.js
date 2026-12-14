@@ -26,3 +26,14 @@ test('resume buttons open the resume modal', () => {
   fireEvent.click(screen.getAllByRole('button', { name: /resume/i })[0]);
   expect(screen.getByTitle('Shota Curtis Ruo — Resume')).toBeInTheDocument();
 });
+
+test('clicking a photo opens the gallery and arrows move through it', () => {
+  render(<App />);
+  fireEvent.click(screen.getByRole('button', { name: 'Open photo: Castle' }));
+  const dialog = screen.getByRole('dialog', { name: 'Photo: Castle' });
+  expect(dialog).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Next photo' }));
+  expect(screen.getByRole('dialog', { name: 'Photo: Rice fields' })).toBeInTheDocument();
+  fireEvent.keyDown(document, { key: 'Escape' });
+  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+});
