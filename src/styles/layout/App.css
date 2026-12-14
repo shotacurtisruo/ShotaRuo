@@ -1,111 +1,178 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap');
 
-html, body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
-  background-color: var(--bg-page);
+/* ============================================
+   FIELD NOTES — global tokens and shared pieces
+   ============================================ */
+
+:root {
+  --fn-bg: #0e1210;
+  --fn-bg-raised: #18201b;
+  --fn-line: #2a332d;
+  --fn-line-strong: #3a453e;
+  --fn-text: #efebe1;
+  --fn-text-soft: #c3c7be;
+  --fn-muted: #9da69e;
+  --fn-accent: #f2a65a;
+  --fn-serif: 'Instrument Serif', Georgia, serif;
+  --fn-sans: Inter, system-ui, -apple-system, sans-serif;
+  --fn-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --fn-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --fn-wrap: 1240px;
 }
+
 html {
   scroll-behavior: smooth;
-}
-section {
-  min-height: auto; /* Changed from 100vh to auto for better mobile spacing */
-  width: 100%;
-  overflow-x: hidden; /* Prevent horizontal scroll on mobile */
+  background: var(--fn-bg);
 }
 
-/* Only apply min-height to hero section */
-section:first-of-type {
-  min-height: 100vh;
-  min-height: 100dvh; /* Use dynamic viewport height for better mobile support */
-  position: relative;
-  display: block;
-  overflow: visible;
-}
-
-/* iOS Safari specific fix for hero section */
-@supports (-webkit-touch-callout: none) {
-  section:first-of-type {
-    min-height: -webkit-fill-available;
-  }
-}
-
-#root {
-  height: 100%;
-  background-color: var(--bg-page);
+body {
+  background: var(--fn-bg);
+  color: var(--fn-text);
+  font-family: var(--fn-sans);
 }
 
 .App {
-  flex: 1;
-  text-align: center;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
+  overflow-x: clip;
 }
 
-.main-content {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
+.App a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.left {
-  text-align: left;
+.fn-wrap {
+  max-width: var(--fn-wrap);
+  margin: 0 auto;
+  padding: 0 32px;
 }
 
-/* Base typography */
-h1 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(1.5rem, 2vw, 2rem);
-  color: var(--text-primary);
-}
-h2 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(1.25rem, 1.5vw, 1.5rem);
-  padding: clamp(8px, 1vw, 10px);
-  color: var(--text-primary);
-}
-h3 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(0.875rem, 1.5vh, 1rem);
-  color: var(--text-primary);
-}
-h4 {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(1.25rem, 2vw, 1.5rem);
-  padding: clamp(10px, 1.5vw, 15px);
-  color: var(--text-primary);
+.fn-mono {
+  font-family: var(--fn-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
-p {
-  font-family: 'Inter', sans-serif;
-  color: var(--text-primary);
-  font-size: clamp(0.875rem, 1.5vw, 1rem);
-  padding: clamp(2px, 0.5vw, 4px);
-}
-li {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(0.875rem, 1.2vw, 1rem);
-  padding: clamp(2px, 0.5vw, 3px);
-}
-a {
-  font-family: 'Inter', sans-serif;
-  font-size: clamp(0.875rem, 1.5vw, 1rem);
+.fn-h2 {
+  margin: 0;
+  font-family: var(--fn-serif);
+  font-weight: 400;
+  font-size: clamp(44px, 6vw, 64px);
+  letter-spacing: -0.02em;
+  line-height: 1;
 }
 
-.Home {
-  text-align: center;
-}
+/* ---------- Buttons ---------- */
 
-/* Buttons inherit the site font; individual buttons style themselves */
-button {
-  font-family: 'Inter', sans-serif;
+.fn-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font: 500 15px/1 var(--fn-sans);
   cursor: pointer;
+  border: 0;
+  transition: transform 0.3s var(--fn-ease), box-shadow 0.3s var(--fn-ease),
+    background-size 0.4s var(--fn-ease), color 0.4s var(--fn-ease);
 }
 
-/* Phones: the plain scrolling page (see App.js). Room for the fixed
-   header, as the flythrough plane gives it on desktop. */
-.page-flat {
-  padding-top: clamp(75px, 10vw, 100px);
+/* Solid: a streak of light sweeps across on hover */
+.fn-btn--solid {
+  overflow: hidden;
+  background: var(--fn-accent);
+  color: var(--fn-bg) !important;
+}
+.fn-btn--light {
+  background: var(--fn-text);
+}
+.fn-btn--solid::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.7s var(--fn-ease);
+}
+.fn-btn--solid:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(242, 166, 90, 0.35);
+}
+.fn-btn--solid:hover::after {
+  left: 130%;
+}
+
+/* Ghost: fills up from the bottom on hover */
+.fn-btn--ghost {
+  border: 1px solid rgba(239, 235, 225, 0.5);
+  color: var(--fn-text);
+  background: linear-gradient(var(--fn-text), var(--fn-text)) no-repeat bottom / 100% 0;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.fn-btn--ghost:hover {
+  background-size: 100% 100%;
+  color: var(--fn-bg);
+}
+
+.fn-btn:focus-visible,
+.App a:focus-visible,
+.App button:focus-visible {
+  outline: 2px solid var(--fn-accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Scroll reveal (see shared/Reveal.js) ---------- */
+
+.fn-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s var(--fn-ease), transform 0.9s var(--fn-ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.fn-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Scroll progress bar ---------- */
+
+.fn-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--fn-accent);
+  transform-origin: left;
+  transform: scaleX(var(--scroll-progress, 0));
+  z-index: 60;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .fn-wrap {
+    padding: 0 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .App *,
+  .App *::before,
+  .App *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .fn-reveal {
+    opacity: 1;
+    transform: none;
+  }
 }

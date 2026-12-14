@@ -1,8 +1,28 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+beforeAll(() => {
+  window.scrollTo = () => {};
+});
+
+test('renders the hero name and the featured Nibbit section', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1, name: 'Shota Ruo' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /nibbit/i })).toBeInTheDocument();
+});
+
+test('carousel arrows change the Nibbit caption', () => {
+  render(<App />);
+  expect(screen.getByText('Write real Python to move the bunny')).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Next screen' }));
+  expect(screen.getByText('Fewer runs, more stars')).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Previous screen' }));
+  fireEvent.click(screen.getByRole('button', { name: 'Previous screen' }));
+  expect(screen.getByText('A fresh set of puzzles every day')).toBeInTheDocument();
+});
+
+test('resume buttons open the resume modal', () => {
+  render(<App />);
+  fireEvent.click(screen.getAllByRole('button', { name: /resume/i })[0]);
+  expect(screen.getByTitle('Shota Curtis Ruo — Resume')).toBeInTheDocument();
 });
