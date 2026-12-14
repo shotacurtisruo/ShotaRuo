@@ -52,7 +52,11 @@ export const EXPERIENCE = [
 export const PHOTOS = [
   { src: '/images/photos/IMG_1073.webp', label: 'Brothers', alt: 'Three brothers at graduation' },
   { src: '/images/photos/IMG_1590_Original.webp', label: 'Japan', alt: 'Shrine steps in Japan' },
+  { src: '/images/photos/lakeside.webp', label: 'Lakeside', alt: 'A swan on a lake below big summer clouds, with swan boats docked behind' },
+  { src: '/images/photos/castle.webp', label: 'Castle', alt: 'A Japanese castle with green roofs on a tall stone base' },
+  { src: '/images/photos/ricefields.webp', label: 'Rice fields', alt: 'Golden rice fields and a village below forested hills' },
   { src: '/images/photos/IMG_3746.webp', label: 'Elsie', alt: 'Elsie the dog in a car seat' },
+  { src: '/images/photos/trail.webp', label: 'Trail', alt: 'Elsie smiling on a dirt trail in green hills' },
   { src: '/images/photos/IMG_3731.webp', label: 'Hoops', alt: 'Basketball hoop at sunset' },
   { src: '/images/photos/IMG_2842.webp', label: 'Lake', alt: 'Snowy lake from above' },
   { src: '/images/photos/IMG_3812.webp', label: 'Team', alt: 'Basketball team in a gym' },
