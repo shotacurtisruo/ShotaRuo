@@ -169,7 +169,9 @@
 }
 
 .ticker-star {
-  color: var(--fn-accent);
+  color: var(--fn-muted);
+  font-family: var(--fn-sans);
+  font-size: 0.6em;
 }
 
 @keyframes ticker {

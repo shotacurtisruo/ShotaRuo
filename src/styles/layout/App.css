@@ -12,7 +12,7 @@
   --fn-text: #efebe1;
   --fn-text-soft: #c3c7be;
   --fn-muted: #9da69e;
-  --fn-accent: #f2a65a;
+  --fn-accent: #ece6d8; /* cream ink — no hue, photos carry the color */
   --fn-serif: 'Instrument Serif', Georgia, serif;
   --fn-sans: Inter, system-ui, -apple-system, sans-serif;
   --fn-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
@@ -71,7 +71,7 @@ body {
   gap: 8px;
   min-height: 46px;
   padding: 0 22px;
-  border-radius: 999px;
+  border-radius: 2px;
   font: 500 15px/1 var(--fn-sans);
   cursor: pointer;
   border: 0;
@@ -101,7 +101,7 @@ body {
 }
 .fn-btn--solid:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(242, 166, 90, 0.35);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
 .fn-btn--solid:hover::after {
   left: 130%;

@@ -55,7 +55,7 @@ export const HeroSection = ({ onResume }) => (
           TICKER.map((item) => (
             <React.Fragment key={`${copy}-${item}`}>
               <span>{item}</span>
-              <span className="ticker-star">✺</span>
+              <span className="ticker-star">—</span>
             </React.Fragment>
           ))
         )}
