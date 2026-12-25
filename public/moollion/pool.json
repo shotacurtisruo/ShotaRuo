@@ -1,0 +1,18 @@
+{
+  "in": {
+    "2027-01-05": [
+      "residence-halls", "restaurants", "majors", "unitrans-lines", "street-tolkien", "picnic-day",
+      "alumni-artists", "campus-food", "streets", "minors", "chancellors", "arboretum-animals", "campus-halls",
+      "cafes-dessert", "subject-codes", "street-birds", "ncaa-sports", "bike-parts", "apartments", "eggheads",
+      "languages", "alumni-athletes", "street-artists", "campus-spots", "parks", "colleges", "arboretum-gardens",
+      "sororities", "phds", "street-colleges", "k12-schools", "fraternities", "engineering-majors",
+      "sister-cities", "alumni-public", "studies-majors", "grocery-stores", "asucd-units", "hotels", "bike-shops",
+      "davis-festivals", "museums", "mu-spots", "sport-clubs", "street-tomatoes", "shields-things",
+      "campus-animals", "ge-areas", "strawberries", "coho-foods", "ag-majors", "vet-specialties", "raptors",
+      "street-trees", "campus-store", "mountain-west", "arc-spots", "traditions", "cow-guts", "student-centers",
+      "street-parks", "campus-streets", "craft-center", "aggie-venues", "bio-majors", "street-presidents",
+      "campus-apartments", "student-farm", "band-instruments", "big-sky"
+    ]
+  },
+  "out": {}
+}
