@@ -12,6 +12,7 @@ export const SOCIAL_LINKS = {
 
 export const NAV_LINKS = [
   { id: 'nibbit', label: 'Nibbit' },
+  { id: 'moollion', label: 'Moollion' },
   { id: 'work', label: 'Work' },
   { id: 'log', label: 'Log' },
 ];
@@ -26,7 +27,8 @@ export const TICKER = [
   'Incoming Software Engineer at Reazon Holdings',
   'Founding Engineer at Buzzit',
   'Nibbit on the App Store',
-  'Statistical Data Science, UC Davis',
+  'UC Davis alum, Statistical Data Science',
+  'Moollion, the daily Davis trivia game',
   'Flutter · React · Firebase · Python',
 ];
 
@@ -41,6 +43,11 @@ export const NIBBIT = {
     { src: '/images/nibbit/4-levelup.webp', alt: 'Nibbit level up screen', caption: 'Level up and unlock new looks' },
     { src: '/images/nibbit/5-friends.webp', alt: 'Nibbit friends leaderboard', caption: 'Race your friends on every board' },
   ],
+};
+
+/* The game itself is published into public/moollion from its own project. */
+export const MOOLLION = {
+  link: '/moollion/',
 };
 
 export const PROJECTS = [

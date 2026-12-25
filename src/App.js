@@ -1,7 +1,7 @@
 /* ============================================
    MAIN APP COMPONENT — "Field Notes"
    A cinematic one-pager: photo hero, featured
-   Nibbit carousel, projects, work log, photos.
+   Nibbit carousel, Moollion ride, projects, work log, photos.
    ============================================ */
 
 import './styles/layout/App.css';
@@ -11,6 +11,7 @@ import { Header, Footer } from './components/layout';
 import {
   HeroSection,
   NibbitSection,
+  MoollionSection,
   ProjectsSection,
   ExperienceSection,
   PhotoSection,
@@ -32,6 +33,7 @@ function App() {
       <main>
         <HeroSection onResume={openResume} />
         <NibbitSection />
+        <MoollionSection />
         <ProjectsSection />
         <ExperienceSection />
         <PhotoSection />

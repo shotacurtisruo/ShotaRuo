@@ -66,6 +66,21 @@
   }
   .fn-nav a,
   .fn-nav button {
+    padding: 0 7px;
+  }
+  .fn-nav .fn-nav-home {
     padding: 0 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .fn-nav {
+    padding: 4px;
+    font-size: 12px;
+    gap: 0;
+  }
+  .fn-nav a,
+  .fn-nav button {
+    padding: 0 6px;
   }
 }

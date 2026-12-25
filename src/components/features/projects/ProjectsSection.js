@@ -9,14 +9,14 @@ export const ProjectsSection = () => (
       <h2 className="fn-h2">
         More things I've <em>made</em>
       </h2>
-      <span className="fn-mono projects-count">02 — 03</span>
+      <span className="fn-mono projects-count">03 — 04</span>
     </Reveal>
 
     <ul className="projects-list">
       {PROJECTS.map((p, i) => (
         <Reveal as="li" key={p.title} delay={i * 90}>
           <a className="project-row" href={p.link} target="_blank" rel="noreferrer">
-            <span className="fn-mono project-num">{String(i + 2).padStart(2, '0')}</span>
+            <span className="fn-mono project-num">{String(i + 3).padStart(2, '0')}</span>
             <span className="project-title">
               {p.italic && <em>{p.italic}</em>}
               {p.rest}

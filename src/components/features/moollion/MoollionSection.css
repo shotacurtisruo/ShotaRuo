@@ -1,0 +1,150 @@
+/* The section is taller than the screen; the extra height is the road. */
+.moo {
+  --moo-ink: #231b2e; /* the game's outline colour, also the route strip at the foot of the scene */
+  height: 280vh;
+  margin-top: 60px;
+}
+
+.moo-pin {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100svh;
+}
+
+.moo-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--moo-ink);
+}
+
+.moo-scene,
+.moo-title canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.moo-title {
+  position: absolute;
+  top: clamp(72px, 13%, 120px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  line-height: 0;
+  pointer-events: none;
+}
+
+/* --px is one art pixel, set by the scene, so the title shares its grid. */
+.moo-title canvas {
+  width: calc(153 * var(--px, 3px));
+  height: calc(34 * var(--px, 3px));
+  margin: 0 auto;
+}
+
+.moo-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: 28px;
+  padding-bottom: 32px;
+}
+
+.moo-bar .fn-mono {
+  color: var(--fn-muted);
+}
+
+.moo-pitch p {
+  margin: 10px 0 0;
+  max-width: 44ch;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--fn-text-soft);
+}
+
+.moo-stop {
+  min-height: 96px;
+}
+
+.moo-stop .fn-mono {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.moo-stop-text {
+  animation: moo-stop 0.4s var(--fn-ease) both;
+}
+
+.moo-stop-name {
+  margin-top: 6px;
+  font-family: var(--fn-serif);
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.moo-stop-fact {
+  margin-top: 4px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--fn-text-soft);
+}
+
+.moo-play {
+  white-space: nowrap;
+}
+
+@keyframes moo-stop {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 960px) {
+  .moo-bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px 24px;
+    padding-top: 20px;
+    padding-bottom: 24px;
+  }
+  .moo-pitch {
+    grid-column: 1 / -1;
+  }
+  .moo-stop {
+    min-height: 0;
+  }
+  .moo-stop-name {
+    font-size: 26px;
+  }
+  .moo-stop-fact {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .moo-bar {
+    column-gap: 16px;
+  }
+  .moo-stop .fn-mono {
+    letter-spacing: 0.04em;
+  }
+  .moo-play {
+    padding: 0 16px;
+  }
+  .moo-stop-name {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moo {
+    height: auto;
+  }
+  .moo-pin {
+    position: static;
+  }
+}
