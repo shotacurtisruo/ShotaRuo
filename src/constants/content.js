@@ -16,7 +16,14 @@ export const NAV_LINKS = [
   { id: 'log', label: 'Log' },
 ];
 
+export const REAZON = {
+  name: 'Reazon Holdings, Inc.',
+  link: 'https://reazon.jp/',
+  logo: '/images/reazon.svg',
+};
+
 export const TICKER = [
+  'Incoming Software Engineer at Reazon Holdings',
   'Founding Engineer at Buzzit',
   'Nibbit on the App Store',
   'Statistical Data Science, UC Davis',
@@ -42,6 +49,7 @@ export const PROJECTS = [
 ];
 
 export const EXPERIENCE = [
+  { dates: 'Incoming', role: 'Software Engineer', org: REAZON.name, logo: REAZON.logo, link: REAZON.link, current: true },
   { dates: '2025 → now', role: 'Founding Engineer', org: 'Buzzit', current: true },
   { dates: '2025 → Dec 2026', role: 'Computer Technician', org: 'UC Davis School of Education' },
   { dates: '2025 → 2026', role: 'Project Lead, SWE Intern', org: 'Narb' },

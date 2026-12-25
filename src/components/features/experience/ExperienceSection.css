@@ -44,6 +44,12 @@
   min-width: 0;
 }
 
+.log-logo img {
+  display: block;
+  height: 32px;
+  width: auto;
+}
+
 .log-dates.is-current {
   color: var(--fn-accent);
 }
