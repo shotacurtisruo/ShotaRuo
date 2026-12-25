@@ -378,9 +378,9 @@ note: Players, coaches and Olympians. Last names are fine.
 
 [10] Urijah Faber = Faber; The California Kid; California Kid | Ken O'Brien = O'Brien | John Morrison = John Hennigan; Johnny Nitro; Johnny Mundo; Morrison
 [15] Chris Petersen = Petersen | Dan Hawkins | Max Arfsten = Arfsten
-[30] Chima Moneke = Moneke | Corey Hawkins | Nathaniel Hackett | Ejiro Evero = Evero | Mike Bellotti = Bellotti | J. T. O'Sullivan = O'Sullivan | Khari Jones | Rolf Benirschke = Benirschke
-[60] Paul Hackett | Peter Snell = Snell | Dave Scott | Nick Aliotti = Aliotti | Mike Moroski = Moroski | Daniel Descalso = Descalso | Bo Eason = Eason | Daniel Fells = Fells | Brynton Lemar = Lemar | Colton Schmidt = Schmidt | Quincy Amarikwa = Amarikwa | Joe Biagini = Biagini | Kim Conley = Conley | Bob Biggs = Biggs | Terry Kubicka = Kubicka
-[85] Demario Warren = Warren | Ty Kelly = Kelly | Brita Sigourney = Sigourney | Tim Lajcik = Lajcik | Emily Azevedo = Azevedo | Cory Lekkerkerker = Lekkerkerker | Nabilai Kibunguchy = Kibunguchy | Casey Merrill = Merrill | Rich Martini = Martini | Carrie Johnson = Johnson | Alycia Moulton = Moulton | Mark Payne = Payne | Colby Slater = Slater | Bakari Grant = Grant | Linda Somers = Somers | Demi Runas = Runas | Scott Weltz = Weltz | Cyndy Poor = Poor | Seth Weil = Weil | Cathy Carr = Carr
+[30] Chima Moneke = Moneke | Corey Hawkins | Nathaniel Hackett | Ejiro Evero = Evero | Mike Bellotti = Bellotti | J. T. O'Sullivan = O'Sullivan; J.T. O'Sullivan; JT O'Sullivan | Khari Jones | Rolf Benirschke = Benirschke | Kim Conley = Conley
+[60] Paul Hackett | Peter Snell = Snell | Dave Scott | Nick Aliotti = Aliotti | Mike Moroski = Moroski | Daniel Descalso = Descalso | Bo Eason = Eason | Daniel Fells = Fells | Brynton Lemar = Lemar | Colton Schmidt = Schmidt | Quincy Amarikwa = Amarikwa | Joe Biagini = Biagini | Bob Biggs = Biggs | Terry Kubicka = Kubicka
+[85] Demario Warren = Warren | Ty Kelly = Kelly | Brita Sigourney = Sigourney | Tim Lajcik = Lajcik | Emily Azevedo = Azevedo | Cory Lekkerkerker = Lekkerkerker | Nabilai Kibunguchy = Kibunguchy | Casey Merrill = Merrill | Rich Martini = Martini | Carrie Johnson = Johnson | Alycia Moulton = Moulton | Mark Payne = Payne | Colby Slater = Slater; Babe Slater | Bakari Grant = Grant | Linda Somers = Somers | Demi Runas = Runas | Scott Weltz = Weltz | Cyndy Poor = Poor | Seth Weil = Weil | Cathy Carr = Carr; Cathy Carr West; Cathy West | Mike Wise = Wise | Scott Gordon = Gordon | Matt Marshall = Marshall | Brad Bell = Bell
 [100] Cara-Beth Burnside = Burnside
 `,"../../prompts/alumni-public.txt":`prompt: Name a UC Davis alum in science, business or government
 category: people
@@ -389,9 +389,9 @@ source: https://en.wikipedia.org/wiki/List_of_University_of_California,_Davis_al
 
 [10] London Breed = Breed | Stephen Robinson = Steve Robinson; Robinson
 [15] Andrew Huberman = Huberman | Jackie Speier = Speier | Tracy Caldwell Dyson = Tracy Dyson; Tracy Caldwell; Dyson; Astronaut Dyson
-[30] Darrell Steinberg = Steinberg | Kimberly Guilfoyle = Guilfoyle | Jimmy Panetta = Panetta | Tani Cantil-Sakauye = Cantil-Sakauye | Charles Rice = Charles M. Rice; Charlie Rice; Rice | George Miller = Miller | Adam Steltzner = Steltzner | Ryan Roslansky = Roslansky
-[60] Kim Schrier = Schrier | Ann Veneman = Veneman | Alex Lee | Marie Alvarado-Gil = Alvarado-Gil | Dave Cortese = Cortese | Heather Fargo = Fargo | Elihu Harris = Harris | Nadine Burke Harris = Burke Harris | Delaine Eastin = Eastin | John Watson = Watson | Bonnie Bassler = Bassler | Michael Kotlikoff = Kotlikoff | Carol Folt = Folt | Chris Crawford = Crawford | David Mas Masumoto = Mas Masumoto; Masumoto | Riley Bechtel = Bechtel
-[85] Dave Loebsack = Loebsack | Cal Dooley = Dooley | Mari Pangestu = Pangestu | Anna Escobedo Cabral = Anna Cabral; Cabral | Kaveh Madani = Madani | Nelson Pass = Pass | Miranda Du = Du | Gurdev Khush = Khush | David Kappos = Kappos | Diane Bryant = Bryant | Edward DeLong = DeLong | Laurie Grindle = Grindle | Patricia Cowings = Cowings | Kimberly Budil = Kim Budil; Budil | Maurice Gallagher = Gallagher
+[30] Darrell Steinberg = Steinberg | Kimberly Guilfoyle = Guilfoyle | Jimmy Panetta = Panetta | Tani Cantil-Sakauye = Cantil-Sakauye | Charles Rice = Charles M. Rice; Charlie Rice; Rice | George Miller = Miller | Adam Steltzner = Steltzner | Ryan Roslansky = Roslansky | Ann Veneman = Veneman
+[60] Kim Schrier = Schrier | Alex Lee | Marie Alvarado-Gil = Alvarado-Gil | Dave Cortese = Cortese | Heather Fargo = Fargo | Elihu Harris = Harris | Nadine Burke Harris = Burke Harris | Delaine Eastin = Eastin | John Watson = Watson | Bonnie Bassler = Bassler | Michael Kotlikoff = Kotlikoff | Carol Folt = Folt | Chris Crawford = Crawford | David Mas Masumoto = Mas Masumoto; Masumoto | Riley Bechtel = Bechtel | Tim Mondavi = Mondavi
+[85] Dave Loebsack = Loebsack | Cal Dooley = Dooley | Mari Pangestu = Pangestu | Anna Escobedo Cabral = Anna Cabral; Cabral | Kaveh Madani = Madani | Nelson Pass = Pass | Miranda Du = Du | Gurdev Khush = Khush | David Kappos = Kappos | Diane Bryant = Bryant | Edward DeLong = DeLong | Laurie Grindle = Grindle | Patricia Cowings = Cowings | Kimberly Budil = Kim Budil; Budil | Maurice Gallagher = Gallagher | Anthony Soohoo = Soohoo | Jeffrey Katz = Katz | Eric Mar = Mar | Christopher Newhall = Newhall; Chris Newhall | Henry Wedler = Wedler; Hoby Wedler
 [100] Katherine Esau = Esau
 `,"../../prompts/apartments.txt":`prompt: Name a Davis apartment complex
 category: town
@@ -400,10 +400,10 @@ generic: west, north, south, first, fifth, town, college, community, villa, vill
 source: https://localwiki.org/davis/Apartments
 
 [10] The U = University Village; The U University Village | The Colleges at La Rue = Colleges at La Rue; The Colleges | The Ramble = Ramble | The Drake = Drake
-[15] The Green at West Village = The Green; West Village | Sol at West Village = Sol | Lexington = The Lexington | The Arbors = Arbors | Sycamore Lane | The Edge = Edge; Alder Ridge
-[30] Alvarado Parkside | Alvarado Sunset | Chaparral | The Trees = Trees | The Willows = Willows | Wake Forest | Tanglewood | Orchard Park | Primero Grove = Primero | Russell Park | Solano Park | Parkside | University Court | University Commons | The Lofts = Lofts | The Grove at Davis = The Grove; Grove | Identity | Greystone | Pinon = Piñon | Arlington Farm | Oakshade Commons = Oakshade | Atriums at La Rue Park = The Atriums; Atriums; La Rue Park | Casitas = Las Casitas | The Viridian = Viridian
-[60] Adobe at Evergreen = Adobe | Aggie Square | Alhambra | Allégre = Allegre | Almondwood | Anderson Court | Anderson Place | Aspen Village | Avalon | Cambridge House | Cascade | Chautauqua | Chestnut Place | Clubside | Cranbrook | Crystal Grove Lane = Crystal Grove | DaVinci = Da Vinci | Eastlake | Ellington | Fountain Circle | Fox Creek | Glacier Point | Greenbriar | Hanover Place | Heather Glen | J Street | La Casa de Flores = Casa de Flores | La Salle | Lakeshore | Meadow Ridge | Pennsylvania Place | Pepperwood | Portage Bay | Renaissance Park | Rosewood Park | Saratoga West | Seville at Mace Ranch = Seville | Silverstone | Sorrento | Stratford Place = Stratford | Sundance | Suntree | Tamarack | Temescal | Terracina | Twin Pines | Tuscany Villas | University House | University Pines | University Square | Viking | Woodside | College Town Commons | Pacifico | Stonegate Village = Stonegate | Pinecrest | Sterling Pointe
-[85] 407 First Street | 8th and Wake = Eighth and Wake | Academy Lane | Aggie Garden | Americana Arms | Brisa Villas | Cal Davis | Camellia | Cesar Chavez Plaza = Cesar Chavez | Chateau | Clearwater | Crescent Villa | Dartmouth | Davis Townhouse | Davisville | Eleanor Roosevelt Circle = Eleanor Roosevelt | El Macero Village | Fifth Avenue Place | Glide Place | Green Leaf College Square = College Square | Hanover North Studios = Hanover North | Ikkyu | Kensington | Kober | Lanai Garden | Le Tournesol | Marco at Cannery = Marco | Orange Tree | Owendale Community = Owendale | Oxford Parkside | Parque Plaza | Parque Santiago | Patio | Redwood Tree | Regency Arms | Rosa Parks Townhouses = Rosa Parks | Sherwood & Forest Arms = Sherwood; Forest Arms | Slatter's Court = Slatters | Sojourner Truth Garden = Sojourner Truth | St. George = Saint George | Triebhaus | VJ Manor | Walnut Manor | Westwood Townhouse = Westwood | Windmere | Wong | Kings & Queens = Kings and Queens
+[15] The Green at West Village = The Green; West Village | Sol at West Village = Sol | Lexington = The Lexington | The Arbors = Arbors | Sycamore Lane | The Edge = Edge; Alder Ridge | Tanglewood | Greystone
+[30] Alvarado Parkside | Alvarado Sunset | Chaparral | The Trees = Trees | The Willows = Willows | Wake Forest | Orchard Park | Primero Grove = Primero | Russell Park | Solano Park | Parkside | University Court | University Commons | The Lofts = Lofts | The Grove at Davis = The Grove; Grove | Identity | Pinon = Piñon | Arlington Farm | Oakshade Commons = Oakshade | Atriums at La Rue Park = The Atriums; Atriums; La Rue Park | Casitas = Las Casitas | The Viridian = Viridian | Almondwood
+[60] Adobe at Evergreen = Adobe | Aggie Square | Alhambra | Allégre = Allegre | Anderson Court | Anderson Place | Aspen Village | Avalon | Cambridge House | Cascade | Chautauqua | Chestnut Place | Clubside | Cranbrook | Crystal Grove Lane = Crystal Grove | DaVinci = Da Vinci | Eastlake | Ellington | Fountain Circle | Fox Creek | Glacier Point | Greenbriar | Hanover Place | Heather Glen | J Street | La Casa de Flores = Casa de Flores | La Salle | Lakeshore | Meadow Ridge | Pennsylvania Place | Pepperwood | Portage Bay | Renaissance Park | Rosewood Park | Saratoga West | Seville at Mace Ranch = Seville | Silverstone | Sorrento | Stratford Place = Stratford | Sundance | Suntree | Tamarack | Temescal | Terracina | Twin Pines | Tuscany Villas | University House | University Pines | University Square | Viking | Woodside | College Town Commons | Pacifico | Stonegate Village = Stonegate | Pinecrest | Sterling Pointe
+[85] 407 First Street | 8th and Wake = Eighth and Wake | Academy Lane | Aggie Garden | Americana Arms | Brisa Villas | Cal Davis | Camellia | Cesar Chavez Plaza = Cesar Chavez | Chateau | Clearwater | Crescent Villa | Dartmouth | Davis Townhouse | Davisville | Eleanor Roosevelt Circle = Eleanor Roosevelt | El Macero Village | Fifth Avenue Place | Glide Place | Green Leaf College Square = College Square | Hanover North Studios = Hanover North | Ikkyu | Kensington | Kober | Lanai Garden | Le Tournesol | Marco at Cannery = Marco | Orange Tree | Owendale Community = Owendale | Oxford Parkside | Parque Plaza | Parque Santiago | Patio | Redwood Tree | Regency Arms | Rosa Parks Townhouses = Rosa Parks | Sherwood & Forest Arms = Sherwood; Forest Arms | Slatter's Court = Slatters | Sojourner Truth Garden = Sojourner Truth | St. George = Saint George | Triebhaus | VJ Manor | Walnut Manor | Westwood Townhouse = Westwood | Windmere | Wong | Kings & Queens = Kings and Queens | Glenwood Arms | Christie Court | 811 H Street | Eighth Street Apartments = 8th Street Apartments | Campus Manor | C Street Apartments | I Street Apartments
 [100] Sharps and Flats
 `,"../../prompts/arboretum-animals.txt":`prompt: Name an animal you might spot in the Arboretum
 category: outdoors
@@ -422,8 +422,8 @@ source: https://en.wikipedia.org/wiki/University_of_California,_Davis,_Arboretum
 
 [10] T. Elliot Weier Redwood Grove = Redwood; Redwoods; Weier Redwood; Big Trees; Redwood Forest; Forest
 [15] Australian Collection = Australia; Eucalyptus; New Zealand; Eucalyptus Trees; Gum Trees | Desert Collection = Cactus; Cacti; Succulent; Succulents
-[30] Peter J. Shields Oak Grove = Shields Oak; Oak; Oaks; Oak Trees; Oak Forest | East Asian Collection = East Asia; Asian; Japanese Garden; Chinese Garden | Mediterranean Collection
-[60] Carolee Shields White Flower Garden = White Flower; Moon Garden; Gazebo; White Garden; Wedding Garden | Ruth Risdon Storer Garden = Storer; Ruth Storer; Valley-Wise | Conifer Collection = Conifers; Pine Trees; Pines; Evergreens | South American Collection = South America | Native American Contemplative Garden = Native American | North Coast Collection | Hummingbird GATEway Garden = Hummingbird; Pollinator Garden | Arboretum GATEway Garden = Gateway
+[30] Peter J. Shields Oak Grove = Shields Oak; Oak; Oaks; Oak Trees; Oak Forest | East Asian Collection = East Asia; Asian; Japanese Garden; Chinese Garden | Mediterranean Collection | Carolee Shields White Flower Garden = White Flower; Moon Garden; Gazebo; White Garden; Wedding Garden
+[60] Ruth Risdon Storer Garden = Storer; Ruth Storer; Valley-Wise | Conifer Collection = Conifers; Pine Trees; Pines; Evergreens | South American Collection = South America | Native American Contemplative Garden = Native American | North Coast Collection | Hummingbird GATEway Garden = Hummingbird; Pollinator Garden | Arboretum GATEway Garden = Gateway
 [85] Eric E. Conn Acacia Grove = Acacia; Acacias | Mary Wattis Brown Garden = Mary Wattis Brown Garden of California Native Plants; Mary Wattis Brown; Native Plants; California Natives; Native Plant Garden | Southwest U.S.A. and Mexican Collection = Southwest; Mexican; Southwest USA Mexican | California Foothill Collection = Foothill; Foothills | Arboretum Terrace Garden = Terrace; Lois Crowe Patio; Lois Crowe | Valley Oak Grove = Valley Oak | Animal Science GATEway Garden = Animal Science | Good Life Garden = Good Life | California Rock Garden = Rock; Geology Garden | Nature's Gallery Court = Nature's Gallery
 [100] Warren G. Roberts Redbud Collection = Redbud; Roberts Redbud; Redbuds
 `,"../../prompts/arc-spots.txt":`prompt: Name something you can do or use at the ARC
@@ -446,8 +446,8 @@ source: https://localwiki.org/davis/ASUCD
 [10] Unitrans = The buses; Buses; Bus; Bus System; The Bus; Double Deckers; Double Decker Bus | Coffee House = CoHo; The CoHo; Memorial Union Coffee House; Coffee Shop; Cafe | Picnic Day
 [15] The Pantry = Pantry; Food pantry; Free Food; Free Groceries; Food Bank | Bike Barn = Bike Shop; Bike Repair | The California Aggie = California Aggie; The Aggie; Aggie; Newspaper; School Newspaper; Student Newspaper; The Paper
 [30] Whole Earth Festival = Whole Earth; WEF | KDVS = Radio station; KDVS radio; Radio; College Radio | Aggie ReStore = Restore; Aggie Reuse; Thrift Store; Reuse Store
-[60] Entertainment Council = Lawntopia; Concerts; Concert; Movie Nights | Creative Media | Experimental College | AggieTV = Aggie TV; Aggie Studios | Tipsy Taxi = Safety Transportation Service; Safe Rides; Safe Ride; Drunk Bus | Book Exchange
-[85] Cal Aggie Camp | Center for the Environment = Campus Center for the Environment; CCE | Office of Advocacy and Student Representation = OASR | Pride Festival = Pride | Housing Advising for Undergraduate Students = HAUS; Housing advising | Student Health and Wellness = SHAW | Mental Health Initiative | Innovation and Research Lab
+[60] Entertainment Council = Lawntopia; Concerts; Concert; Movie Nights | Creative Media | Experimental College | AggieTV = Aggie TV; Aggie Studios | Tipsy Taxi = Safety Transportation Service; Safe Rides; Safe Ride; Drunk Bus | Book Exchange | Housing Day = ASUCD Housing Day
+[85] Cal Aggie Camp | Center for the Environment = Campus Center for the Environment; CCE | Office of Advocacy and Student Representation = OASR | Pride Festival = Pride | Housing Advising for Undergraduate Students = HAUS; Housing advising | Student Health and Wellness = SHAW | Mental Health Initiative | Innovation and Research Lab | Lobby Corps | Campus Cinema | Project Compost = Compost | Campus Safety
 [100] Refrigerator Services = Mini fridge rentals; Mini fridges; Mini fridge; Fridge rental; Refrigerators
 `,"../../prompts/band-instruments.txt":`prompt: Name an instrument in the UC Davis marching band
 category: campus
@@ -515,9 +515,9 @@ note: Past shops count.
 
 [10] Bike Barn = The Bike Barn; Barn; Campus Bike Shop; UC Davis Bike Shop
 [15] Ken's Bike-Ski-Board = Ken's; Ken's Bike and Ski; Ken's Bike Ski Board
-[30] Freewheeler = Freewheeler Bicycle Center | Davis Bike Collective = Bike Collective; Collective; Bike Church; Bike Coop; Bike Co-op | B&L Bike Shop = B&L; BL; B and L
-[60] Green Bicycle Depot = Bike Depot; Green Depot; Green Bicycle | APEX Cycles = Apex | Davis Cyclery = Cyclery | Wheelworks | Bike Garage = Garage
-[85] T&M Bike Shop = T&M; TM; T and M | Davis Bike Exchange = Bike Exchange | Blisworks Bikes = Blisworks | Sangha Cycling = Sangha | Bicycle Engineering | Innerlight Cycles = Innerlight | Davis Bike Repair | Bicycle Medic | Real Bicycles
+[30] Freewheeler = Freewheeler Bicycle Center | Davis Bike Collective = Bike Collective; Collective; Bike Church; Bike Coop; Bike Co-op | B&L Bike Shop = B&L; BL; B and L | APEX Cycles = Apex
+[60] Green Bicycle Depot = Bike Depot; Green Depot; Green Bicycle | Davis Cyclery = Cyclery | Wheelworks | Bike Garage = Garage
+[85] T&M Bike Shop = T&M; TM; T and M | Davis Bike Exchange = Bike Exchange | Blisworks Bikes = Blisworks | Sangha Cycling = Sangha | Bicycle Engineering | Innerlight Cycles = Innerlight | Davis Bike Repair | Bicycle Medic | Real Bicycles | The Bike People = Bike People | Bike Hub | Mad Cat Bicycles = Mad Cat
 [100] Toby's Mobile Workshop = Toby's
 `,"../../prompts/bio-majors.txt":`prompt: Name a major in the College of Biological Sciences
 category: academics
@@ -537,10 +537,10 @@ generic: common, list, village, world, root, stand, road, south, corner, sweet, 
 source: https://localwiki.org/davis/Cafes
 
 [10] Mishka's = Mishka's Cafe; Mishkas | Starbucks | Philz Coffee = Philz
-[15] Peet's Coffee = Peets | Temple Coffee = Temple | The Coffee House = CoHo; Coffee House; Campus Coffee Shop
-[30] Dutch Bros | Baskin Robbins | Teabo | Lazi Cow = Lazy Cow | Yolo Berry Yogurt = Yoloberry; Yolo Berry | Cultivé Frozen Yogurt = Cultive | Davis Creamery | Sweet and Shavery | Mochinut | Tea List = The Tea List | Jamba Juice = Jamba | Noah's Bagels = Noahs | Crepeville | Gong Cha | Sharetea = Share Tea | T4 = T4 Tea For U; Tea For U | Quickly | Cold Stone Creamery = Coldstone | The Old Teahouse = Old Tea House | Tomo Tea House = Tomo | Insomnia Cookies = Insomnia | Ben & Jerry's | Teaspoon | Yogurtland
-[60] Delta of Venus | Common Grounds | Cloud Forest Cafe = Cloud Forest | Black Frog Coffee = Black Frog | Let Them Eat Cake | The Candy House of Davis = Candy House | Fluffy Donuts | The Posh Bagel = Posh Bagel | Icekrimski = Icekrimski Cafe | Konditorei | Pachamama Coffee = Pachamama | Village Bakery | Cafe Bernardo | Cargo Coffee | Volt Coffee | Camellia Coffee Roasters = Camellia | Jasmine Tea House | Bio Brew | World Traveler Coffee Roasters | Upper Crust Baking = Upper Crust; Upper Crust Bakery | Vampire Penguin | Pinkberry | Estelle Bakery = Estelle; Estelle Bakery & Patisserie | MandRo Teahouse = Mandro; Mandro's
-[85] Rosetta Cafe = Rosetta | Root of Happiness | Yolo Fruit Stand | Espresso Road | Cafe 110 | Davis Bread and Desserts | Sugar Daddies | Jake's Desserts = Jakes | 3rd & U Cafe = 3rd and U; Third and U | Barista Brew Cafe | CoHo South = South CoHo | Farmer's Kitchen Cafe = Farmers Kitchen
+[15] Peet's Coffee = Peets | Temple Coffee = Temple | The Coffee House = CoHo; Coffee House; Campus Coffee Shop | Baskin Robbins | Crepeville
+[30] Dutch Bros | Teabo | Lazi Cow = Lazy Cow | Yolo Berry Yogurt = Yoloberry; Yolo Berry | Cultivé Frozen Yogurt = Cultive | Davis Creamery | Sweet and Shavery | Mochinut | Tea List = The Tea List | Jamba Juice = Jamba | Noah's Bagels = Noahs | Gong Cha | Sharetea = Share Tea | T4 = T4 Tea For U; Tea For U | Quickly | Cold Stone Creamery = Coldstone | The Old Teahouse = Old Tea House | Tomo Tea House = Tomo | Insomnia Cookies = Insomnia | Ben & Jerry's | Teaspoon | Yogurtland | Dairy Queen = DQ
+[60] Delta of Venus | Common Grounds | Cloud Forest Cafe = Cloud Forest | Black Frog Coffee = Black Frog | Let Them Eat Cake | The Candy House of Davis = Candy House | Fluffy Donuts | The Posh Bagel = Posh Bagel | Icekrimski = Icekrimski Cafe | Konditorei | Pachamama Coffee = Pachamama | Village Bakery | Cafe Bernardo | Cargo Coffee | Volt Coffee | Camellia Coffee Roasters = Camellia | Jasmine Tea House | Bio Brew | World Traveler Coffee Roasters | Upper Crust Baking = Upper Crust; Upper Crust Bakery | Vampire Penguin | Pinkberry | Estelle Bakery = Estelle; Estelle Bakery & Patisserie | MandRo Teahouse = Mandro; Mandro's | Ciocolat | Tapioca Express
+[85] Rosetta Cafe = Rosetta | Root of Happiness | Yolo Fruit Stand | Espresso Road | Cafe 110 | Davis Bread and Desserts | Sugar Daddies | Jake's Desserts = Jakes | 3rd & U Cafe = 3rd and U; Third and U | Barista Brew Cafe | CoHo South = South CoHo | Farmer's Kitchen Cafe = Farmers Kitchen | Seattle's Best Coffee = Seattle's Best | Marvelli's | Leatherby's | The Good Scoop = Good Scoop | Bon Mange
 [100] A Corner to Myself
 `,"../../prompts/campus-animals.txt":`prompt: Name an animal you can find on the UC Davis campus
 category: campus
@@ -583,9 +583,9 @@ source: https://localwiki.org/davis/Campus_Buildings
 note: Residence halls have their own question, so they don't count here.
 
 [10] Wellman | Olson | Mrak = Administration Building; Admin Building; Chancellor's Office | Kemper
-[15] Young | Hart | Storer
-[30] Hunt | Briggs | Haring | Hutchison | Kerr | King | Sproul | Voorhies | Wickson | Bainer
-[60] North | South | Dutton | Cruess | Everson | Kleiber | Meyer | Robbins | Walker | Hoagland | Rock = Peter A. Rock | Ghausi | Freeborn | Wright
+[15] Young | Hart | Storer | Haring
+[30] Hunt | Briggs | Hutchison | Kerr | King | Sproul | Voorhies | Wickson | Bainer | California | Sciences Lecture = Sciences Lecture Hall; 123 Sciences; Sci Lec; Science Lecture Hall
+[60] North | South | Dutton | Cruess | Everson | Kleiber | Meyer | Robbins | Walker | Hoagland | Rock = Peter A. Rock | Ghausi | Freeborn | Wright | Gallagher = Maurice J. Gallagher Hall | Tupper
 [85] Asmundson | Veihmeyer | Bowley | Schalm | Roessler | Gladys Valley = Valley
 [100] Hoagland Hall Annex = Hoagland Annex
 `,"../../prompts/campus-spots.txt":`prompt: Name a campus building or landmark that isn't a "Hall"
@@ -596,8 +596,8 @@ source: https://localwiki.org/davis/Campus_Buildings
 [10] Memorial Union = MU; the MU | Shields Library = Shields; Peter J. Shields Library; library; Main Library | The Silo = Silo | The ARC = ARC; Activities and Recreation Center; Gym; The Gym; Campus Gym; Rec Center
 [15] Mondavi Center = Mondavi; Performing Arts Center; Concert Hall; Theater | The Death Star = Death Star; Social Sciences and Humanities Building; SSH; Social Sciences; Social Sciences Building; Metal Building; Silver Building; Spaceship Building; Maze Building | Manetti Shrem = Manetti Shrem Museum; Shrem; Art Museum; Museum
 [30] Bike Barn | The Quad = Quad; The Lawn; Main Quad; Hammocks; Big Lawn | Coffee House = CoHo | The Arboretum = Arboretum; Arb; Duck Pond; Creek; The Creek; Botanical Garden | Student Community Center = SCC | Rec Pool = Recreation Pool; Swimming Pool; Outdoor Pool; The Pool | Water Tower = Water Towers; The Big Water Tower | UC Davis Bookstore = Bookstore; Campus Store | Aggie Stadium = UC Davis Health Stadium; Health Stadium; Football Stadium; Football Field | The Pavilion = Pavilion; ARC Pavilion; University Credit Union Center | California Hall = California Lecture Hall; Cal Hall | The Eggheads = Eggheads; Egghead; Bookhead; Eye on Mrak
-[60] South Silo | The Dairy = Dairy; Cows; Cow Barn; Dairy Barn; Cow Farm | Physics Building | Chemistry Building | Life Sciences Building = Life Sciences | Mathematical Sciences Building = MSB; Math Sciences | Hickey Gym = Hickey | The Domes = Domes; Baggins End | Craft Center = Pottery Studio | The Grove = Surge III; Surge 3 | Music Building | Art Building | Cross Cultural Center | Buehler Alumni Center = Alumni Center; Buehler | Equestrian Center = Horse Barn; Stables | Robert Mondavi Institute = RMI | Teaching and Learning Complex = TLC
-[85] Hog Barn = Pig Barn; Pig Farm | Wyatt Pavilion = Wyatt; Wyatt Theatre | Arena Theatre = Arena Theater | Schaal Aquatics Center = Schaal | California Raptor Center = Raptor Center | University Airport = Airport; Runway | Academic Surge | Surge II = Surge 2 | Surge IV = Surge 4 | Aggie Surplus = Bargain Barn; Surplus Store | Crocker Nuclear Laboratory = Crocker; Crocker Nuclear Lab | Putah Creek Lodge | Cole Facility | Eichhorn Family House | B Barn | Genome and Biomedical Sciences Facility = Genome Center; GBSF | Primate Center = California National Primate Research Center; Primate Research Center
+[60] South Silo | The Dairy = Dairy; Cows; Cow Barn; Dairy Barn; Cow Farm | Physics Building | Chemistry Building | Life Sciences Building = Life Sciences | Mathematical Sciences Building = MSB; Math Sciences | Hickey Gym = Hickey | The Domes = Domes; Baggins End | Craft Center = Pottery Studio | The Grove = Surge III; Surge 3 | Music Building | Art Building | Cross Cultural Center | Buehler Alumni Center = Alumni Center; Buehler | Equestrian Center = Horse Barn; Stables | Robert Mondavi Institute = RMI | Teaching and Learning Complex = TLC | The Gunrock = Gunrock Pub; Silo Pub; Gunrock | Quad Parking Structure = Quad Parking; Quad Structure
+[85] Hog Barn = Pig Barn; Pig Farm | Wyatt Pavilion = Wyatt; Wyatt Theatre | Arena Theatre = Arena Theater | Schaal Aquatics Center = Schaal | California Raptor Center = Raptor Center | University Airport = Airport; Runway | Academic Surge | Surge II = Surge 2 | Surge IV = Surge 4 | Aggie Surplus = Bargain Barn; Surplus Store | Crocker Nuclear Laboratory = Crocker; Crocker Nuclear Lab | Putah Creek Lodge | Cole Facility | Eichhorn Family House | B Barn | Genome and Biomedical Sciences Facility = Genome Center; GBSF | Primate Center = California National Primate Research Center; Primate Research Center | Campus Carillon = Carillon
 [100] Incinerator Building = Incinerator
 `,"../../prompts/campus-store.txt":`prompt: Name something you can buy at the UC Davis Campus Store
 category: campus
@@ -643,7 +643,7 @@ source: https://en.wikipedia.org/wiki/List_of_cattle_breeds
 [15] Highland = Scottish Highland; Highlander; Fluffy Cow; Hairy Cow; Fuzzy Cow; Scottish Cow | Wagyu = Kobe; Japanese Black | Hereford
 [30] Brahman = Brahma | Guernsey | Brown Swiss | Charolais | Red Angus | Shorthorn = Milking Shorthorn; Beef Shorthorn | Limousin | Simmental | Belgian Blue | Belted Galloway = Oreo; Beltie | Dexter | Ayrshire
 [60] Zebu | Galloway | Watusi = Ankole-Watusi; Ankole | Santa Gertrudis | Beefmaster | Brangus | Gelbvieh | Chianina | Piedmontese | White Park | Nelore | Gir = Gyr | Sahiwal | Corriente = Criollo | Red Poll | Devon = North Devon; Red Devon | Beefalo | Fleckvieh | Heck | Nguni | Normande | Kerry | Welsh Black | Chillingham | Dutch Belted = Lakenvelder | Florida Cracker = Cracker | Maine-Anjou
-[85] Ongole | Guzerat = Kankrej | Droughtmaster | Speckle Park | Yakutian | Vechur | Boran | Murray Grey = Murray Gray | Bonsmara | Blonde d'Aquitaine | Montbéliarde | Gloucester | Aubrac | Hungarian Grey = Hungarian Gray | British White | Salers | Tarentaise | Norwegian Red | Pinzgauer | Randall = Randall Lineback; Lineback | Lincoln Red | South Devon | Sussex | Romagnola | Hérens = Herens | Marchigiana | Camargue
+[85] Ongole | Guzerat = Kankrej | Droughtmaster | Speckle Park | Yakutian | Vechur | Boran | Murray Grey = Murray Gray | Bonsmara | Blonde d'Aquitaine | Montbéliarde | Gloucester | Aubrac | Hungarian Grey = Hungarian Gray | British White | Salers | Tarentaise | Norwegian Red | Pinzgauer | Randall = Randall Lineback; Lineback | Lincoln Red | South Devon | Sussex | Romagnola | Hérens = Herens | Marchigiana | Camargue | Villard-de-Lans
 [100] Pineywoods = Piney Woods
 `,"../../prompts/chancellors.txt":`prompt: Name a UC Davis chancellor, past, present or acting
 category: people
@@ -677,8 +677,8 @@ source: https://www.ucdavis.edu/majors
 [10] College of Engineering = Engineers | College of Letters and Science = L&S; Letters & Science; Letters and Sciences; Liberal Arts; Arts and Sciences; Arts and Science
 [15] School of Veterinary Medicine = Vet School; Vet Med; Veterinary; Vet; Animal Doctor School; Veterinarian School; Vets
 [30] College of Agricultural and Environmental Sciences = CAES; CA&ES; Agriculture; Ag School; Agricultural Sciences; Ag; Farming School; Aggie School; Environmental Science | College of Biological Sciences = CBS; Biological Science; Biology; Life Sciences; Bio Sci
-[60] School of Law = King Hall; Law School; Law; Lawyer School | School of Medicine = Med School; Medical School; Med; Doctor School; Medical | Graduate Studies = Grad School; Graduate School; Grad Studies
-[85] Graduate School of Management = GSM; Business School; Management; Business; MBA; MBA Program; Biz School | School of Education = Teaching School; Teacher School; Teaching Credential | Continuing and Professional Education = CPE; Continuing Education; Extension; UC Davis Extension
+[60] School of Law = King Hall; Law School; Law; Lawyer School | School of Medicine = Med School; Medical School; Med; Doctor School; Medical | Graduate Studies = Grad School; Graduate School; Grad Studies | Graduate School of Management = GSM; Business School; Management; Business; MBA; MBA Program; Biz School
+[85] School of Education = Teaching School; Teacher School; Teaching Credential | Continuing and Professional Education = CPE; Continuing Education; Extension; UC Davis Extension
 [100] Betty Irene Moore School of Nursing = Nursing; Nursing School; Betty Irene Moore
 `,"../../prompts/cow-guts.txt":`prompt: Name a part of a cow's insides that dinner passes through
 category: campus
@@ -722,10 +722,10 @@ drop: festival, davis, fest
 source: https://localwiki.org/davis/Festivals
 
 [10] Picnic Day | Whole Earth Festival = Whole Earth; WEF; Hippie Festival; Earth Day; Hippie Fest
-[15] Celebrate Davis | Fourth of July = 4th of July; July 4th; July Fourth; Fireworks; Independence Day; Firework Show; Fourth of July Fireworks
-[30] International Festival = Cultural Festival; Culture Festival; Multicultural Festival | Davis Beer Week = Beer Week; Beer Fest; Beer Festival; Brewfest; Beer and Cider Festival; Oktoberfest; Craft Beer | Davis Shakespeare Festival = Shakespeare; Theater Festival; Play Festival | Turkey Trot = Thanksgiving Run; Thanksgiving Race | Davis Music Festival = Music | Holiday Tree Lighting = Tree Lighting; Christmas Tree Lighting; Candlelight Parade; Holiday Parade; Christmas Parade; Christmas Lights; Holiday Lights | Davis Pride = Pride; Gay Pride; Pride Week; Pride Parade; LGBT Festival; Drag Show | Zombie Bike Parade = Zombie Bike; Halloween Bike Parade; Zombie Parade
-[60] Davis Feminist Film Festival = Feminist Film | Davis International Film Festival = International Film; Film Festival | Davis Jazz Artists Festival = Jazz; Jazz Artists; Jazz Festival | Juneteenth | Black Family Day = Black Family Week | Native American Culture Days | Asian Pacific Culture Week | La Raza Cultural Days | Causeway Classic = Sac State Game; Football Game | Bike Auction | Davis Children's Nutcracker = Nutcracker | Davis Neighbors' Night Out = Neighbors Night Out | UC Davis Film Festival | Davis Double Century = Double Century
-[85] Ground & Field Theatre Festival = Ground and Field; Ground and Field Theatre; Ground and Field Theater Festival | Tour de Cluck | Davis Stampede = Stampede | Davis Cyclebration = Cyclebration | Pig Day | Davis Criterium = Criterium | Village Feast
+[15] Celebrate Davis | Fourth of July = 4th of July; July 4th; July Fourth; Fireworks; Independence Day; Firework Show; Fourth of July Fireworks | Davis Music Festival = Music
+[30] International Festival = Cultural Festival; Culture Festival; Multicultural Festival | Davis Beer Week = Beer Week; Beer Fest; Beer Festival; Brewfest; Beer and Cider Festival; Oktoberfest; Craft Beer | Davis Shakespeare Festival = Shakespeare; Theater Festival; Play Festival | Turkey Trot = Thanksgiving Run; Thanksgiving Race | Holiday Tree Lighting = Tree Lighting; Christmas Tree Lighting; Candlelight Parade; Holiday Parade; Christmas Parade; Christmas Lights; Holiday Lights | Davis Pride = Pride; Gay Pride; Pride Week; Pride Parade; LGBT Festival; Drag Show | Zombie Bike Parade = Zombie Bike; Halloween Bike Parade; Zombie Parade | Davis International Film Festival = International Film; Film Festival
+[60] Davis Feminist Film Festival = Feminist Film | Davis Jazz Artists Festival = Jazz; Jazz Artists; Jazz Festival | Juneteenth | Black Family Day = Black Family Week | Native American Culture Days | Asian Pacific Culture Week | La Raza Cultural Days | Causeway Classic = Sac State Game; Football Game | Bike Auction | Davis Children's Nutcracker = Nutcracker | Davis Neighbors' Night Out = Neighbors Night Out | UC Davis Film Festival | Davis Double Century = Double Century | Housing Day | Asian American Film Festival = Asian American Film | Harvest Festival = Fall Festival
+[85] Ground & Field Theatre Festival = Ground and Field; Ground and Field Theatre; Ground and Field Theater Festival | Tour de Cluck | Davis Stampede = Stampede | Davis Cyclebration = Cyclebration | Pig Day | Davis Criterium = Criterium | Village Feast | Third-Eye Theatre Festival = Third Eye; Third Eye Theater | Lavender Graduation = Lavender Grad | Banff Mountain Film Festival = Banff | Burning Bike Festival = Burning Bike
 [100] California Duck Days = Duck Days; Duck Day
 `,"../../prompts/eggheads.txt":`prompt: Name one of Robert Arneson's Egghead sculptures
 category: campus
@@ -753,10 +753,10 @@ category: people
 source: https://localwiki.org/davis/Fraternities
 
 [10] Sigma Chi | Sigma Nu | Pi Kappa Alpha = Pike | Alpha Epsilon Pi = AEPi
-[15] Theta Chi | Sigma Alpha Epsilon = SAE | Kappa Sigma
-[30] Alpha Gamma Rho = AGR | Alpha Kappa Psi = AKPsi | Alpha Phi Omega = APO | Alpha Phi Alpha | Delta Sigma Pi = DSP | Delta Chi | Lambda Chi Alpha = Lambda Chi | Phi Delta Theta = Phi Delt | Pi Kappa Phi | Tau Kappa Epsilon = TKE | Theta Tau | Lambda Phi Epsilon | Beta Theta Pi = Beta | Chi Phi | Theta Xi | Zeta Psi | Omega Psi Phi | Kappa Alpha Psi | Phi Gamma Delta = Fiji
+[15] Theta Chi | Sigma Alpha Epsilon = SAE | Kappa Sigma | Phi Delta Theta = Phi Delt
+[30] Alpha Gamma Rho = AGR | Alpha Kappa Psi = AKPsi | Alpha Phi Omega = APO | Alpha Phi Alpha | Delta Sigma Pi = DSP | Delta Chi | Lambda Chi Alpha = Lambda Chi | Pi Kappa Phi | Tau Kappa Epsilon = TKE | Theta Tau | Lambda Phi Epsilon | Beta Theta Pi = Beta | Chi Phi | Theta Xi | Zeta Psi | Omega Psi Phi | Kappa Alpha Psi | Phi Gamma Delta = Fiji
 [60] Alpha Sigma Phi | Delta Kappa Epsilon = DKE | Delta Lambda Phi | Delta Sigma Phi | Zeta Beta Tau = ZBT | Pi Alpha Phi | Sigma Alpha Mu = Sammy | Sigma Phi Epsilon = SigEp | Phi Kappa Psi = Phi Psi | Phi Beta Sigma | Phi Alpha Delta | Phi Delta Epsilon | Lambda Theta Phi | Nu Alpha Kappa | Sigma Lambda Beta | Gamma Zeta Alpha | Sigma Mu Delta | Delta Epsilon Mu
-[85] Alpha Gamma Omega | Alpha Zeta Psi | Alpha Zeta Tau | Beta Gamma Phi | Delta Delta Rho | Epsilon Sigma Rho | Upsilon Sigma Alpha | Phi Delta Phi | Phi Sigma Pi | Psi Chi Omega | Beta Chi Theta | Phi Chi Theta
+[85] Alpha Gamma Omega | Alpha Zeta Psi | Alpha Zeta Tau | Beta Gamma Phi | Delta Delta Rho | Epsilon Sigma Rho | Upsilon Sigma Alpha | Phi Delta Phi | Phi Sigma Pi | Psi Chi Omega | Beta Chi Theta | Phi Chi Theta | Delta Phi Beta
 [100] Chi Rho Omicron
 `,"../../prompts/ge-areas.txt":`prompt: Name a kind of class UC Davis makes everyone take (a GE requirement)
 category: academics
@@ -790,7 +790,7 @@ source: https://localwiki.org/davis/Grocery_Stores
 [15] Davis Food Co-op = Coop; Co-op; Food Co-op; The Co-op; Hippie Store; Organic Store; Food Coop | Nugget Markets = Nugget; Nugget Market | Farmers Market = Davis Farmers Market; Saturday Market
 [30] Save Mart = Savemart | Grocery Outlet = Gross Out; GrossOut | Dollar Tree | Whole Foods = Whole Foods Market
 [60] Albertsons | International Food Market | Kim's Mart = Kims | Westlake Market = Westlake | Ikeda's = Ikedas Market | UC Davis Meat Lab = Meat Lab | Lucky = Lucky's | Ralphs | Circle K | Mercado Davis = Mercado
-[85] Natural Food Works | Olive Drive Market | Pedrick Produce = Pedrick | Yolo Fruit Stand = Fruit Stand | Tarad Thai Asian Market = Tarad Thai; Tarad
+[85] Natural Food Works | Olive Drive Market | Pedrick Produce = Pedrick | Yolo Fruit Stand = Fruit Stand | Tarad Thai Asian Market = Tarad Thai; Tarad | Food Fair | State Market = Harvest Market | Ray's Food Place = Ray's | Ho Ho Market = Ho Ho
 [100] Impossible Acres
 `,"../../prompts/hotels.txt":`prompt: Name a hotel or motel in Davis, past or present
 category: town
@@ -800,8 +800,8 @@ source: https://localwiki.org/davis/Hotels
 [10] Best Western | Motel 6 | Holiday Inn Express = Holiday Inn
 [15] Hyatt Place = Hyatt; Hyatt on Campus; Campus Hotel | La Quinta | Days Inn
 [30] Residence Inn = Residence Inn by Marriott; Marriott | Aggie Inn | Hallmark Inn = Hallmark | Hilton Garden Inn = Hilton | Hyatt House
-[60] University Park Inn & Suites = University Park | Econo Lodge = Econolodge | Best Western University Lodge = University Lodge | Howard Johnson = HoJo
-[85] Best Western Palm Court = Palm Court; Palm Court Hotel
+[60] University Park Inn & Suites = University Park | Econo Lodge = Econolodge | Best Western University Lodge = University Lodge | Howard Johnson = HoJo | Comfort Suites | Best Western Palm Court = Palm Court; Palm Court Hotel
+[85] University Hotel | Terminal Hotel = Hotel Aggie | American Hotel | Buena Vista Hotel = Buena Vista | Gafford Hotel = Gafford | Hotel Etna = Etna; Hunt Hotel | University Bed and Breakfast = University Bed & Breakfast; University B&B
 [100] Hotel Davis = The Hotel Davis
 `,"../../prompts/interstate-80.txt":`prompt: Name a state you'd cross on Interstate 80
 category: california
@@ -820,9 +820,9 @@ source: https://localwiki.org/davis/Schools
 
 [10] Davis Senior High School = Davis High; DHS
 [15] Holmes Junior High
-[30] Harper Junior High | Emerson Junior High | Da Vinci = Da Vinci Charter Academy; Da Vinci High
-[60] North Davis Elementary = North Davis | Korematsu Elementary = Fred Korematsu | Birch Lane Elementary = Birch Lane | Pioneer Elementary | Cesar Chavez Elementary = Chavez | Willett Elementary = Robert Willett
-[85] Patwin Elementary | Marguerite Montgomery Elementary = Montgomery | King High School = Martin Luther King High; MLK High | Davis School for Independent Study = DSIS; Independent Study
+[30] Harper Junior High = Frances Harper Junior High School | Emerson Junior High | Da Vinci = Da Vinci Charter Academy; Da Vinci High | North Davis Elementary = North Davis
+[60] Korematsu Elementary = Fred Korematsu | Birch Lane Elementary = Birch Lane | Pioneer Elementary | Cesar Chavez Elementary = Chavez | Willett Elementary = Robert Willett | Davis Adult School = Davis Adult and Community Education; Adult School
+[85] Patwin Elementary | Marguerite Montgomery Elementary = Montgomery | King High School = Martin Luther King High; MLK High | Davis School for Independent Study = DSIS; Independent Study | Valley Oak Elementary = Valley Oak; East Davis Elementary
 [100] Fairfield Elementary
 `,"../../prompts/languages.txt":`prompt: Name a language with its own course code at UC Davis
 category: academics
@@ -899,10 +899,10 @@ source: https://localwiki.org/davis/Museums
 note: Past ones count.
 
 [10] Manetti Shrem Museum of Art = Manetti Shrem; Shrem; The Shrem; Art Museum; Campus Art Museum; UC Davis Art Museum | Bohart Museum of Entomology = Bohart; Bug museum; Insect museum; Butterfly Museum; Entomology Museum
-[15] US Bicycling Hall of Fame = Bicycling Hall of Fame; Bike Hall of Fame; Bicycle Hall of Fame; Bike Museum; Bicycle Museum; Bicycling Museum | Pence Gallery = Pence
-[30] Explorit Science Center = Explorit; Science Museum; Kids Science Museum; Childrens Museum; Science Center | Design Museum | Craft Center Gallery = Craft | John Natsoulas Gallery = Natsoulas; Natsoulas Center for the Arts
-[60] Gorman Museum of Native American Art = Gorman; C.N. Gorman; Carl Gorman Museum; Native American Museum; Native American Art | Memorial Union Art Gallery = MU Gallery; Memorial Union; MU Art Gallery | Nelson Gallery = Richard L. Nelson Gallery | Anthropology Museum = Anthropology
-[85] Hattie Weber Museum = Hattie Weber | Heidrick Ag History Center = Heidrick; Ag History Center; Tractor museum; California Agriculture Museum; Farm Museum; Agriculture Museum; Truck Museum | Yolo County Historical Museum = Yolo County Museum; Gibson House; History Museum; Yolo History Museum | Museum of Wildlife and Fish Biology = Wildlife museum; Wildlife and Fish Biology
+[15] US Bicycling Hall of Fame = Bicycling Hall of Fame; Bike Hall of Fame; Bicycle Hall of Fame; Bike Museum; Bicycle Museum; Bicycling Museum | Pence Gallery = Pence | John Natsoulas Gallery = Natsoulas; Natsoulas Center for the Arts; John Natsoulas Art Gallery
+[30] Explorit Science Center = Explorit; Science Museum; Kids Science Museum; Childrens Museum; Science Center | Design Museum | Craft Center Gallery = Craft | The Artery = Artery
+[60] Gorman Museum of Native American Art = Gorman; C.N. Gorman; Carl Gorman Museum; Native American Museum; Native American Art | Memorial Union Art Gallery = MU Gallery; Memorial Union; MU Art Gallery | Nelson Gallery = Richard L. Nelson Gallery | Anthropology Museum = Anthropology | Hattie Weber Museum = Hattie Weber
+[85] Heidrick Ag History Center = Heidrick; Ag History Center; Tractor museum; California Agriculture Museum; Farm Museum; Agriculture Museum; Truck Museum | Yolo County Historical Museum = Yolo County Museum; Gibson House; History Museum; Yolo History Museum | Museum of Wildlife and Fish Biology = Wildlife museum; Wildlife and Fish Biology | Gallery 1855 = 1855 | Third Space | Basement Gallery | Log Cabin Gallery = Log Cabin
 [100] Reiff's Gas Station Museum = Reiff's; Gas station museum; Gas Station
 `,"../../prompts/national-parks.txt":`prompt: Name a national park in California
 category: california
@@ -945,9 +945,9 @@ source: https://localwiki.org/davis/Parks
 
 [10] Central Park | Community Park
 [15] Slide Hill Park = Manor Park; Slide Hill; Manor; The One With the Slide | Arroyo Park
-[30] Covell Park | Northstar Park = North Star | Mace Ranch Park | Sycamore Park | Pioneer Park | Walnut Park | Playfields Park | Chestnut Park | Redwood Park | Wildhorse Park | Oxford Circle Park
-[60] Toad Hollow Dog Park = Toad Hollow; Dog Park; Toad Park; Frog Park | Oak Grove Park | Willow Creek Park = Willowcreek | Village Park | Westwood Park | West Manor Park | Whaleback Park = Whale Park | Civic Center Park | Cedar Park | Putah Creek Park | East Putah Creek Park | N Street Park | College Park | Aspen Greenbelt = Dinosaur Park | La Playa Park | Stonegate Dog Park
-[85] Barbera Playground = Barbera | Bird Entry Park | Frank Lloyd Wright Park | Hacienda Park | Harvest Park | John Barovetto Park = Barovetto | Pirate Park = Mace Ranch Mini Park | Market Park | Northstar Pocket Park = Teacup Park | Flicker Pocket Park = Flicker | Robert Arneson Park = Arneson | Rosecreek Greenbelt = Rosecreek | Sandy Motley Park = Sandy Motley; Motley | Senda Nueva Greenbelt = Senda Nueva | Southfield Greenbelt = Southfield | Tree Memorial Park | Tufts Mini Park = Tufts | Woodbridge Park | Walnut Park South | Yolo County Grasslands Regional Park = Grasslands; Grasslands Regional Park | Putah Creek South Fork Preserve = South Fork Preserve | Putah Creek Riparian Reserve = Riparian Reserve
+[30] Covell Park | Northstar Park = North Star | Mace Ranch Park | Sycamore Park | Pioneer Park | Walnut Park | Playfields Park | Chestnut Park | Redwood Park | Wildhorse Park | Oxford Circle Park | Toad Hollow Dog Park = Toad Hollow; Dog Park; Toad Park; Frog Park
+[60] Oak Grove Park | Willow Creek Park = Willowcreek | Village Park | Westwood Park | West Manor Park | Whaleback Park = Whale Park | Civic Center Park | Cedar Park | Putah Creek Park | East Putah Creek Park | N Street Park | College Park | Aspen Greenbelt = Dinosaur Park | La Playa Park | Stonegate Dog Park
+[85] Barbera Playground = Barbera | Bird Entry Park | Frank Lloyd Wright Park | Hacienda Park | Harvest Park | John Barovetto Park = Barovetto | Pirate Park = Mace Ranch Mini Park | Market Park | Northstar Pocket Park = Teacup Park | Flicker Pocket Park = Flicker | Robert Arneson Park = Arneson | Rosecreek Greenbelt = Rosecreek | Sandy Motley Park = Sandy Motley; Motley | Senda Nueva Greenbelt = Senda Nueva | Southfield Greenbelt = Southfield | Tree Memorial Park | Tufts Mini Park = Tufts | Woodbridge Park | Walnut Park South | Yolo County Grasslands Regional Park = Grasslands; Grasslands Regional Park | Putah Creek South Fork Preserve = South Fork Preserve | Putah Creek Riparian Reserve = Riparian Reserve | Cannery Dog Park | Edna's Playground
 [100] El Macero Estates Mini Park = El Macero Mini Park; El Macero Estates
 `,"../../prompts/phds.txt":`prompt: Name a field you can earn a PhD in at UC Davis
 category: academics
@@ -1104,8 +1104,8 @@ drop: drive, court, place, street, avenue, lane, university, college
 source: https://www.openstreetmap.org/copyright
 
 [10] Stanford | Harvard
-[15] Yale | Princeton
-[30] Cornell | Columbia | Notre Dame | Duke | Georgetown | Dartmouth | Loyola
+[15] Yale | Princeton | Cornell | Columbia
+[30] Notre Dame | Duke | Georgetown | Dartmouth | Loyola
 [60] Purdue | Tulane | Vassar | Wake Forest | Villanova | Rutgers | Syracuse | Pepperdine | Pomona | Scripps | Mills | Claremont | Clemson | Temple | Radcliffe | Wellesley | Amherst | Tufts | Oxford
 [85] Colby | Colgate | Drexel | Fordham | Gonzaga | Lehigh | Bucknell | Lafayette | Regis | Rockwell | Chapman | Antioch | Denison | Auburn | Drake | Albany
 [100] Grinnell = Grinnel
