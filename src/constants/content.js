@@ -45,7 +45,7 @@ export const NIBBIT = {
 
 export const PROJECTS = [
   { title: 'Sho AI', italic: 'Sho', rest: ' AI', description: 'A chatbot that answers questions about me.', link: 'https://sho-ai.vercel.app/' },
-  { title: 'uotani', rest: 'uotani ', accent: '魚谷', description: 'A fishing web game featuring Japan.', link: 'https://uotani.vercel.app/' },
+  { title: 'What’s Yo ETA', rest: 'What’s Yo ETA', description: 'A Claude Code plugin that shows what your agents are doing and when they’ll be done.', link: 'https://github.com/shotacurtisruo/whats-yo-eta' },
 ];
 
 export const EXPERIENCE = [
