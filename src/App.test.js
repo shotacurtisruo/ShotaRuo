@@ -11,6 +11,13 @@ test('renders the hero name and the featured Nibbit section', () => {
   expect(screen.getByRole('heading', { name: /nibbit/i })).toBeInTheDocument();
 });
 
+test('says UC Davis alum and links to Moollion', () => {
+  render(<App />);
+  expect(screen.getByText(/UC Davis alum with a bachelor's in Statistical Data/)).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Moollion' })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /play today's ride/i })).toHaveAttribute('href', '/moollion/');
+});
+
 test('carousel arrows change the Nibbit caption', () => {
   render(<App />);
   expect(screen.getByText('Write real Python to move the bunny')).toBeInTheDocument();
