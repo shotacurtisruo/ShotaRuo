@@ -1,6 +1,6 @@
 import React from 'react';
 import './HeroSection.css';
-import { TICKER } from '../../../constants/content';
+import { REAZON, TICKER } from '../../../constants/content';
 
 /* Splits a word into letters that rise in one after another */
 const Rise = ({ text, start = 0, italic }) => (
@@ -30,9 +30,14 @@ export const HeroSection = ({ onResume }) => (
         <div className="hero-side">
           <div className="fn-mono hero-coords">38.54° N, 121.74° W — Davis, CA</div>
           <p>
-            Founding engineer at Buzzit and UC Davis alum with a bachelor's in Statistical Data
-            Science. I build apps, games and the occasional chatbot.
+            Incoming software engineer at Reazon Holdings, Inc. and founding engineer at Buzzit. UC
+            Davis alum with a bachelor's in Statistical Data Science. I build apps, games and the
+            occasional chatbot.
           </p>
+          <a className="hero-next" href={REAZON.link} target="_blank" rel="noopener noreferrer">
+            <span className="fn-mono">Next up</span>
+            <img src={REAZON.logo} alt={REAZON.name} />
+          </a>
           <div className="hero-actions">
             <a className="fn-btn fn-btn--solid" href="#nibbit">
               See my work ↓

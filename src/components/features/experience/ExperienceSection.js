@@ -15,6 +15,11 @@ export const ExperienceSection = () => (
           <span className="log-role">
             {job.role} · {job.org}
           </span>
+          {job.logo && (
+            <a className="log-logo" href={job.link} target="_blank" rel="noopener noreferrer">
+              <img src={job.logo} alt={job.org} />
+            </a>
+          )}
         </Reveal>
       ))}
     </ol>

@@ -37,3 +37,9 @@ test('clicking a photo opens the gallery and arrows move through it', () => {
   fireEvent.keyDown(document, { key: 'Escape' });
   expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
 });
+
+test('shows the incoming Reazon Holdings role with its logo', () => {
+  render(<App />);
+  expect(screen.getByText(/Software Engineer · Reazon Holdings, Inc\./)).toBeInTheDocument();
+  expect(screen.getAllByRole('img', { name: 'Reazon Holdings, Inc.' })).toHaveLength(2);
+});

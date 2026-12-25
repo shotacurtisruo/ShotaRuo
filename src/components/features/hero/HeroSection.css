@@ -103,6 +103,19 @@
   margin-bottom: 10px;
 }
 
+.hero-next {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.hero-next img {
+  display: block;
+  height: 34px;
+  width: auto;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
