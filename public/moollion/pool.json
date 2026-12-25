@@ -11,7 +11,16 @@
       "campus-animals", "ge-areas", "strawberries", "coho-foods", "ag-majors", "vet-specialties", "raptors",
       "street-trees", "campus-store", "mountain-west", "arc-spots", "traditions", "cow-guts", "student-centers",
       "street-parks", "campus-streets", "craft-center", "aggie-venues", "bio-majors", "street-presidents",
-      "campus-apartments", "student-farm", "band-instruments", "big-sky"
+      "campus-apartments", "student-farm", "band-instruments", "big-sky", "academic-calendar", "aggies",
+      "animal-groups", "baby-animals", "bay-bridges", "big-west", "bike-tickets", "bohart", "cal-chains",
+      "campus-art", "campus-trees", "cheeses", "chickens", "counties", "course-animals", "course-authors",
+      "course-body", "course-countries", "course-disasters", "course-food", "course-music", "course-religions",
+      "dairy-foods", "davis-bands", "davis-bars", "davis-inventions", "davis-mayors", "davis-media", "davis-shops",
+      "degrees", "dorm-banned", "farm-machines", "farmers-market", "getting-around", "goats", "gone-buildings",
+      "grades", "horses", "intramurals", "landmarks", "national-chains", "neighborhoods", "old-subjects",
+      "outdoor-adventures", "pizza-places", "pro-teams", "professors", "reserves", "sac-sights", "shared-housing",
+      "student-apps", "student-fees", "tahoe-ski", "taquerias", "theme-parks", "thiebaud", "uc-mascots",
+      "yolo-crops"
     ]
   },
   "out": {}
