@@ -20,7 +20,14 @@
       "grades", "horses", "intramurals", "landmarks", "national-chains", "neighborhoods", "old-subjects",
       "outdoor-adventures", "pizza-places", "pro-teams", "professors", "reserves", "sac-sights", "shared-housing",
       "student-apps", "student-fees", "tahoe-ski", "taquerias", "theme-parks", "thiebaud", "uc-mascots",
-      "yolo-crops"
+      "yolo-crops", "beer-styles", "bike-types", "boba-orders", "bones", "butterflies", "cal-airports",
+      "cal-beaches", "cal-big-cities", "cal-lakes", "cal-rivers", "cal-wildlife", "cat-breeds", "citrus",
+      "coffee-drinks", "course-arts", "cow-anatomy", "cow-products", "dog-breeds", "famous-cows", "farm-animals",
+      "instruments-orchestra", "lab-gear", "namesakes", "nuts", "ologies", "pasta-shapes", "pigs",
+      "private-colleges", "sf-neighborhoods", "sf-sights", "sheep", "street-counties", "street-spain",
+      "study-abroad", "wine-regions", "yosemite", "asian-restaurants", "burger-sandwich", "commencement",
+      "culture-events", "dorm-packing", "health-services", "med-specialties", "performing-groups",
+      "street-explorers", "street-rivers", "student-builds", "team-conferences", "town-art", "wine-words"
     ]
   },
   "out": {}
