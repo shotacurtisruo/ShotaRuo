@@ -30,8 +30,8 @@ export const HeroSection = ({ onResume }) => (
         <div className="hero-side">
           <div className="fn-mono hero-coords">38.54° N, 121.74° W — Davis, CA</div>
           <p>
-            Founding engineer at Buzzit and Statistical Data Science student at UC Davis. I build
-            apps, games and the occasional chatbot.
+            Founding engineer at Buzzit and UC Davis alum with a bachelor's in Statistical Data
+            Science. I build apps, games and the occasional chatbot.
           </p>
           <div className="hero-actions">
             <a className="fn-btn fn-btn--solid" href="#nibbit">
@@ -55,7 +55,7 @@ export const HeroSection = ({ onResume }) => (
           TICKER.map((item) => (
             <React.Fragment key={`${copy}-${item}`}>
               <span>{item}</span>
-              <span className="ticker-star">—</span>
+              <span className="ticker-star" />
             </React.Fragment>
           ))
         )}
