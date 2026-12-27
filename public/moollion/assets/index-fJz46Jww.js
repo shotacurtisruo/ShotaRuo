@@ -862,9 +862,9 @@ note: Residence halls have their own question, so they don't count here.
 
 [10] Wellman | Olson | Mrak = Administration Building; Admin Building; Chancellor's Office | Kemper
 [15] Young | Hart | Storer | Haring
-[30] Hunt | Briggs | Hutchison | Kerr | King | Sproul | Voorhies | Wickson | Bainer | California | Sciences Lecture = Sciences Lecture Hall; 123 Sciences; Sci Lec; Science Lecture Hall
+[30] Hunt | Briggs | Hutchison | Kerr | King | Sproul | Voorhies | Wickson | Bainer | California | Sciences Lecture = Sciences Lecture Hall; 123 Sciences; Sci Lec; Science Lecture Hall | Giedt = Warren and Leta Giedt; Warren Giedt; 1001 Giedt
 [60] North | South | Dutton | Cruess | Everson | Kleiber | Meyer | Robbins | Walker | Hoagland | Rock = Peter A. Rock | Ghausi | Freeborn | Wright | Gallagher = Maurice J. Gallagher Hall | Tupper
-[85] Asmundson | Veihmeyer | Bowley | Schalm | Roessler | Gladys Valley = Valley
+[85] Asmundson | Veihmeyer | Bowley | Schalm | Roessler | Gladys Valley = Valley | Jungerman = John A. Jungerman; Crocker Nuclear Lab | Green = Mel and Kathleen Green; Life Sciences Building; LSB | Grey = Robert D. Grey; Center for Neuroscience | Nelson
 [100] Hoagland Hall Annex = Hoagland Annex
 `,"../../prompts/campus-spots.txt":`prompt: Name a campus building or landmark that isn't a "Hall"
 category: campus
