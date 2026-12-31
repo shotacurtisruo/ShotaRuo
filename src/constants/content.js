@@ -61,7 +61,7 @@ export const EXPERIENCE = [
   { dates: '2025 → Dec 2026', role: 'Computer Technician', org: 'UC Davis School of Education' },
   { dates: '2025 → 2026', role: 'Project Lead, SWE Intern', org: 'Narb' },
   { dates: '2025', role: 'Front-end Intern', org: 'Pal AI' },
-  { dates: '2023', role: 'Software Developer', org: '#include' },
+  { dates: '2024', role: 'Software Developer', org: '#include' },
 ];
 
 export const PHOTOS = [
