@@ -27,8 +27,104 @@
       "private-colleges", "sf-neighborhoods", "sf-sights", "sheep", "street-counties", "street-spain",
       "study-abroad", "wine-regions", "yosemite", "asian-restaurants", "burger-sandwich", "commencement",
       "culture-events", "dorm-packing", "health-services", "med-specialties", "performing-groups",
-      "street-explorers", "street-rivers", "student-builds", "team-conferences", "town-art", "wine-words"
+      "street-explorers", "street-rivers", "student-builds", "team-conferences", "town-art", "wine-words",
+      "ag-facilities", "aggiecard", "bike-crossings", "computer-labs", "davis-athletes", "davis-famous",
+      "davis-high-teams", "davis-rules", "hair-nails", "shopping-centers", "show-venues", "unitrans-names",
+      "workout-spots"
     ]
   },
-  "out": {}
+  "out": {
+    "counties": "2027-01-05",
+    "pro-teams": "2027-01-05",
+    "theme-parks": "2027-01-05",
+    "uc-mascots": "2027-01-05",
+    "cal-airports": "2027-01-05",
+    "cal-beaches": "2027-01-05",
+    "cal-big-cities": "2027-01-05",
+    "cal-wildlife": "2027-01-05",
+    "private-colleges": "2027-01-05",
+    "wine-regions": "2027-01-05",
+    "bay-bridges": "2027-01-05",
+    "sf-neighborhoods": "2027-01-05",
+    "sf-sights": "2027-01-05",
+    "tahoe-ski": "2027-01-05",
+    "cal-lakes": "2027-01-05",
+    "cal-rivers": "2027-01-05",
+    "yosemite": "2027-01-05",
+    "cal-chains": "2027-01-05",
+    "bones": "2027-01-05",
+    "instruments-orchestra": "2027-01-05",
+    "lab-gear": "2027-01-05",
+    "bike-parts": "2027-01-05",
+    "bike-types": "2027-01-05",
+    "cat-breeds": "2027-01-05",
+    "dog-breeds": "2027-01-05",
+    "cheeses": "2027-01-05",
+    "dairy-foods": "2027-01-05",
+    "beer-styles": "2027-01-05",
+    "boba-orders": "2027-01-05",
+    "citrus": "2027-01-05",
+    "coffee-drinks": "2027-01-05",
+    "nuts": "2027-01-05",
+    "pasta-shapes": "2027-01-05",
+    "animal-groups": "2027-01-05",
+    "baby-animals": "2027-01-05",
+    "chickens": "2027-01-05",
+    "farm-machines": "2027-01-05",
+    "goats": "2027-01-05",
+    "horses": "2027-01-05",
+    "cow-anatomy": "2027-01-05",
+    "cow-products": "2027-01-05",
+    "famous-cows": "2027-01-05",
+    "farm-animals": "2027-01-05",
+    "pigs": "2027-01-05",
+    "sheep": "2027-01-05",
+    "sac-sights": "2027-01-05"
+  },
+  "mix": {
+    "ucdavis": { "ask": 4, "ids": [
+      "academic-calendar", "ag-majors", "aggie-venues", "aggies", "alumni-artists", "alumni-athletes",
+      "alumni-public", "arboretum-animals", "arboretum-gardens", "arc-spots", "asucd-units", "band-instruments",
+      "big-sky", "big-west", "bike-tickets", "bio-majors", "bohart", "campus-animals", "campus-apartments",
+      "campus-art", "campus-food", "campus-halls", "campus-spots", "campus-store", "campus-streets",
+      "campus-trees", "chancellors", "coho-foods", "colleges", "commencement", "course-animals", "course-arts",
+      "course-authors", "course-body", "course-countries", "course-disasters", "course-food", "course-music",
+      "course-religions", "cow-guts", "craft-center", "culture-events", "davis-inventions", "degrees",
+      "dorm-banned", "dorm-packing", "eggheads", "engineering-majors", "fraternities", "ge-areas",
+      "gone-buildings", "grades", "health-services", "intramurals", "languages", "majors", "med-specialties",
+      "minors", "mountain-west", "mu-spots", "namesakes", "ncaa-sports", "old-subjects", "ologies",
+      "outdoor-adventures", "performing-groups", "phds", "picnic-day", "professors", "raptors", "reserves",
+      "residence-halls", "shared-housing", "shields-things", "sororities", "sport-clubs", "strawberries",
+      "student-apps", "student-builds", "student-centers", "student-farm", "student-fees", "studies-majors",
+      "study-abroad", "subject-codes", "team-conferences", "thiebaud", "traditions", "vet-specialties",
+      "wine-words", "ag-facilities", "aggiecard", "computer-labs"
+    ] },
+    "town": { "ask": 2, "ids": [
+      "restaurants", "cafes-dessert", "apartments", "parks", "k12-schools", "sister-cities", "hotels",
+      "bike-shops", "davis-festivals", "museums", "davis-bars", "davis-media", "davis-shops", "getting-around",
+      "landmarks", "national-chains", "neighborhoods", "town-art", "unitrans-lines", "davis-bands", "davis-mayors",
+      "grocery-stores", "farmers-market", "pizza-places", "taquerias", "asian-restaurants", "burger-sandwich",
+      "yolo-crops", "butterflies", "nearby-towns", "yolo-neighbors", "workout-spots", "bike-crossings",
+      "show-venues", "shopping-centers", "hair-nails", "davis-rules", "davis-famous", "davis-athletes",
+      "davis-high-teams", "unitrans-names"
+    ] },
+    "streets": { "ask": 1, "ids": [
+      "street-tolkien", "streets", "street-birds", "street-artists", "street-colleges", "street-tomatoes",
+      "street-trees", "street-parks", "street-presidents", "street-counties", "street-spain", "street-explorers",
+      "street-rivers"
+    ] },
+    "california": { "ask": 0, "ids": [
+      "bart-stations", "bay-bridges", "cal-airports", "cal-beaches", "cal-big-cities", "cal-chains", "cal-lakes",
+      "cal-rivers", "cal-wildlife", "capitol-corridor", "counties", "csu-campuses", "governors", "missions",
+      "national-parks", "private-colleges", "pro-teams", "sac-sights", "sf-neighborhoods", "sf-sights",
+      "state-symbols", "tahoe-ski", "theme-parks", "uc-campuses", "uc-mascots", "wine-regions", "yosemite"
+    ] },
+    "trivia": { "ask": 0, "ids": [
+      "animal-groups", "baby-animals", "beef-cuts", "beer-styles", "bike-parts", "bike-types", "boba-orders",
+      "bones", "cat-breeds", "cattle", "cheeses", "chickens", "citrus", "coffee-drinks", "cow-anatomy",
+      "cow-products", "dairy-foods", "dog-breeds", "famous-cows", "farm-animals", "farm-machines", "goats",
+      "horses", "instruments-orchestra", "interstate-80", "lab-gear", "nuts", "pasta-shapes", "pigs", "sheep",
+      "wine-grapes"
+    ] }
+  }
 }
